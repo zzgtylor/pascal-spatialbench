@@ -1,6 +1,9 @@
 # SpatialBench and pascal-spatial-lint
 
-![SpatialBench 3D Diagnostic Scale Model](./public/renders/spatialbench-hero.jpg)
+[![SpatialBench Social Overview Card](./public/renders/spatialbench-og-card.png)](https://zzgtylor.github.io/pascal-spatialbench/?lang=en)
+
+* Live 3D Failure Museum and `scene.json` Linter [https://zzgtylor.github.io/pascal-spatialbench/?lang=en](https://zzgtylor.github.io/pascal-spatialbench/?lang=en)
+* 20s 1080p Walkthrough and Auto-Repair Video [https://zzgtylor.github.io/pascal-spatialbench/demo/spatialbench-launch-20s.mp4](https://zzgtylor.github.io/pascal-spatialbench/demo/spatialbench-launch-20s.mp4)
 
 SpatialBench is a 100-task architectural geometry benchmark that measures whether language models generate physically valid residential floorplans. The repository pairs the Python evaluation suite with `pascal-spatial-lint`, an interactive Three.js 3D diagnostic museum and client-side geometric referee for Pascal MCP `scene.json` models.
 
