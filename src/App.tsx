@@ -398,7 +398,9 @@ export default function App() {
                         className={`shrink-0 rounded px-1.5 py-0.5 font-mono text-xs font-black ${
                           sys.overallPassPct >= 90
                             ? 'bg-emerald-500 text-slate-950'
-                            : 'bg-rose-500/20 text-rose-300 ring-1 ring-rose-500/40'
+                            : sys.overallPassPct >= 50
+                              ? 'bg-amber-500/20 text-amber-300 ring-1 ring-amber-500/40'
+                              : 'bg-rose-500/20 text-rose-300 ring-1 ring-rose-500/40'
                         }`}
                       >
                         {sys.overallPassPct.toFixed(1)}%

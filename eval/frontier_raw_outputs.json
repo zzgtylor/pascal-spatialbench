@@ -1,0 +1,6352 @@
+{
+  "flash_raw": {
+    "SB-001": {
+      "taskId": "SB-001",
+      "tierId": "T1_STUDIO_COMPACT",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 43234.6,
+      "outputTokens": 11803,
+      "inputTokens": 25105,
+      "totalTokens": 36908,
+      "conversationId": "333fe44f-300f-4fe1-9b01-ffbc881fb18d",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.25,
+            "room": "Studio Living & Sleeping",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.9
+          },
+          {
+            "offset": 0.8,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.85
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.55,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 1,
+            "x": 0.65,
+            "z": 0.38
+          },
+          {
+            "d": 1.8,
+            "kind": "sofa",
+            "room": "Studio Living & Sleeping",
+            "w": 0.9,
+            "x": 5.45,
+            "z": 2
+          },
+          {
+            "d": 1.5,
+            "kind": "bed",
+            "room": "Studio Living & Sleeping",
+            "w": 1.9,
+            "x": 4.95,
+            "z": 4.75
+          }
+        ],
+        "rooms": [
+          {
+            "d": 5.6,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 2.1,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 5.6,
+            "name": "Studio Living & Sleeping",
+            "role": "living",
+            "w": 3.9,
+            "x": 2.1,
+            "z": 0
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "wall": "west",
+            "width": 1
+          },
+          {
+            "offset": 0.6,
+            "room": "Studio Living & Sleeping",
+            "wall": "east",
+            "width": 1
+          },
+          {
+            "offset": 0.25,
+            "room": "Studio Living & Sleeping",
+            "wall": "north",
+            "width": 1.2
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-006": {
+      "taskId": "SB-006",
+      "tierId": "T1_STUDIO_COMPACT",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 37887.88,
+      "outputTokens": 10270,
+      "inputTokens": 25109,
+      "totalTokens": 35379,
+      "conversationId": "d784c13a-e14d-4b46-bcf7-a85fe3df8dd8",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Studio Living & Sleeping",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.9
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Studio Living & Sleeping",
+            "w": 1.6,
+            "x": 0.88,
+            "z": 2.84
+          },
+          {
+            "d": 2,
+            "kind": "sofa",
+            "room": "Studio Living & Sleeping",
+            "w": 0.9,
+            "x": 5.62,
+            "z": 1.96
+          },
+          {
+            "d": 0.6,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 1,
+            "x": 5.3,
+            "z": 5.64
+          }
+        ],
+        "rooms": [
+          {
+            "d": 3.92,
+            "name": "Studio Living & Sleeping",
+            "role": "living",
+            "w": 6.15,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 2.1,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 6.15,
+            "x": 0,
+            "z": 3.92
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.2,
+            "room": "Studio Living & Sleeping",
+            "wall": "south",
+            "width": 1.2
+          },
+          {
+            "offset": 0.78,
+            "room": "Studio Living & Sleeping",
+            "wall": "south",
+            "width": 1.2
+          },
+          {
+            "offset": 0.32,
+            "room": "Bathroom",
+            "wall": "north",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-011": {
+      "taskId": "SB-011",
+      "tierId": "T1_STUDIO_COMPACT",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 36375.29,
+      "outputTokens": 9909,
+      "inputTokens": 25108,
+      "totalTokens": 35017,
+      "conversationId": "6ea075ac-def5-43c9-a7ef-0f5689156d5c",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Studio Living & Sleeping",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.85
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Studio Living & Sleeping",
+            "w": 1.6,
+            "x": 5.43,
+            "z": 1.07
+          },
+          {
+            "d": 2,
+            "kind": "sofa",
+            "room": "Studio Living & Sleeping",
+            "w": 0.9,
+            "x": 5.78,
+            "z": 5.37
+          },
+          {
+            "d": 1,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 0.55,
+            "x": 0.345,
+            "z": 0.57
+          }
+        ],
+        "rooms": [
+          {
+            "d": 6.44,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 2.4,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 6.44,
+            "name": "Studio Living & Sleeping",
+            "role": "living",
+            "w": 3.9,
+            "x": 2.4,
+            "z": 0
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.16,
+            "room": "Studio Living & Sleeping",
+            "wall": "east",
+            "width": 1.2
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "wall": "west",
+            "width": 0.9
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-016": {
+      "taskId": "SB-016",
+      "tierId": "T1_STUDIO_COMPACT",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 39806.45,
+      "outputTokens": 10787,
+      "inputTokens": 25116,
+      "totalTokens": 35903,
+      "conversationId": "9f0d01d8-7e1d-4c59-aaa5-19d4d78586eb",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.25,
+            "room": "Studio Living & Sleeping",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.9
+          },
+          {
+            "offset": 0.35,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.85
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Studio Living & Sleeping",
+            "w": 1.6,
+            "x": 4.8,
+            "z": 5.79
+          },
+          {
+            "d": 2,
+            "kind": "sofa",
+            "room": "Studio Living & Sleeping",
+            "w": 0.9,
+            "x": 5.93,
+            "z": 2.5
+          },
+          {
+            "d": 0.55,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 1,
+            "x": 0.57,
+            "z": 6.515
+          }
+        ],
+        "rooms": [
+          {
+            "d": 6.86,
+            "name": "Studio Living & Sleeping",
+            "role": "living",
+            "w": 4.3,
+            "x": 2.15,
+            "z": 0
+          },
+          {
+            "d": 6.86,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 2.15,
+            "x": 0,
+            "z": 0
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.25,
+            "room": "Studio Living & Sleeping",
+            "wall": "north",
+            "width": 1.2
+          },
+          {
+            "offset": 0.6,
+            "room": "Studio Living & Sleeping",
+            "wall": "east",
+            "width": 1
+          },
+          {
+            "offset": 0.65,
+            "room": "Bathroom",
+            "wall": "west",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-021": {
+      "taskId": "SB-021",
+      "tierId": "T2_ONE_BED_URBAN",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 37143.5,
+      "outputTokens": 10473,
+      "inputTokens": 25122,
+      "totalTokens": 35595,
+      "conversationId": "88ae8761-2afb-4d68-8fd8-9cb16f574c27",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.8,
+            "room": "Living & Dining",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.83,
+            "room": "Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.24,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.85
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2.2,
+            "kind": "sofa",
+            "room": "Living & Dining",
+            "w": 0.9,
+            "x": 0.52,
+            "z": 2
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Master Bedroom",
+            "w": 1.6,
+            "x": 6.35,
+            "z": 1.07
+          },
+          {
+            "d": 1.2,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 0.6,
+            "x": 7.63,
+            "z": 4.8
+          }
+        ],
+        "rooms": [
+          {
+            "d": 6.6,
+            "name": "Living & Dining",
+            "role": "living",
+            "w": 4.3,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 4.1,
+            "name": "Master Bedroom",
+            "role": "bedroom",
+            "w": 3.7,
+            "x": 4.3,
+            "z": 0
+          },
+          {
+            "d": 2.5,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 3.7,
+            "x": 4.3,
+            "z": 4.1
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.58,
+            "room": "Living & Dining",
+            "wall": "west",
+            "width": 1.2
+          },
+          {
+            "offset": 0.6,
+            "room": "Master Bedroom",
+            "wall": "east",
+            "width": 1.2
+          },
+          {
+            "offset": 0.78,
+            "room": "Bathroom",
+            "wall": "east",
+            "width": 0.8
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-026": {
+      "taskId": "SB-026",
+      "tierId": "T2_ONE_BED_URBAN",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 40530.59,
+      "outputTokens": 11071,
+      "inputTokens": 25136,
+      "totalTokens": 36207,
+      "conversationId": "9d678c1f-f97a-4e5c-b337-e010ca10f1af",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.85,
+            "room": "Living & Dining",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.8,
+            "room": "Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.25,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.8
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2.2,
+            "kind": "sofa",
+            "room": "Living & Dining",
+            "w": 0.95,
+            "x": 0.55,
+            "z": 2
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Master Bedroom",
+            "w": 1.6,
+            "x": 6.3,
+            "z": 1.07
+          },
+          {
+            "d": 0.55,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 1,
+            "x": 7.5,
+            "z": 6.7
+          }
+        ],
+        "rooms": [
+          {
+            "d": 7.05,
+            "name": "Living & Dining",
+            "role": "living",
+            "w": 4.45,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 4.3,
+            "name": "Master Bedroom",
+            "role": "bedroom",
+            "w": 3.7,
+            "x": 4.45,
+            "z": 0
+          },
+          {
+            "d": 2.75,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 3.7,
+            "x": 4.45,
+            "z": 4.3
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.62,
+            "room": "Living & Dining",
+            "wall": "west",
+            "width": 1.6
+          },
+          {
+            "offset": 0.65,
+            "room": "Master Bedroom",
+            "wall": "east",
+            "width": 1.4
+          },
+          {
+            "offset": 0.4,
+            "room": "Bathroom",
+            "wall": "east",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-031": {
+      "taskId": "SB-031",
+      "tierId": "T2_ONE_BED_URBAN",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 31796.56,
+      "outputTokens": 8784,
+      "inputTokens": 25134,
+      "totalTokens": 33918,
+      "conversationId": "77405156-7de3-492f-9462-a3a90a159e86",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.25,
+            "room": "Living & Dining",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.9
+          },
+          {
+            "offset": 0.78,
+            "room": "Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.85
+          },
+          {
+            "offset": 0.3,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.8
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Living & Dining",
+            "w": 2.2,
+            "x": 2.25,
+            "z": 6.9
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Master Bedroom",
+            "w": 1.8,
+            "x": 6.5,
+            "z": 1.15
+          },
+          {
+            "d": 1.2,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 0.6,
+            "x": 7.9,
+            "z": 6
+          }
+        ],
+        "rooms": [
+          {
+            "d": 7.5,
+            "name": "Living & Dining",
+            "role": "living",
+            "w": 4.5,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 4.5,
+            "name": "Master Bedroom",
+            "role": "bedroom",
+            "w": 3.8,
+            "x": 4.5,
+            "z": 0
+          },
+          {
+            "d": 3,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 3.8,
+            "x": 4.5,
+            "z": 4.5
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.5,
+            "room": "Living & Dining",
+            "wall": "west",
+            "width": 1.8
+          },
+          {
+            "offset": 0.5,
+            "room": "Living & Dining",
+            "wall": "north",
+            "width": 1.8
+          },
+          {
+            "offset": 0.65,
+            "room": "Master Bedroom",
+            "wall": "east",
+            "width": 1.5
+          },
+          {
+            "offset": 0.65,
+            "room": "Bathroom",
+            "wall": "north",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-036": {
+      "taskId": "SB-036",
+      "tierId": "T2_ONE_BED_URBAN",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 42179.45,
+      "outputTokens": 12413,
+      "inputTokens": 25135,
+      "totalTokens": 37548,
+      "conversationId": "889313be-b5ba-41c2-a66d-7420081e020c",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Living & Dining",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.85
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.8
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.95,
+            "kind": "sofa",
+            "room": "Living & Dining",
+            "w": 2.2,
+            "x": 2.15,
+            "z": 0.55
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Master Bedroom",
+            "w": 1.6,
+            "x": 6.45,
+            "z": 1.07
+          },
+          {
+            "d": 0.55,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 1.2,
+            "x": 7.75,
+            "z": 5.5
+          }
+        ],
+        "rooms": [
+          {
+            "d": 7.95,
+            "name": "Living & Dining",
+            "role": "living",
+            "w": 4.25,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 5.15,
+            "name": "Master Bedroom",
+            "role": "bedroom",
+            "w": 4.2,
+            "x": 4.25,
+            "z": 0
+          },
+          {
+            "d": 2.8,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 4.2,
+            "x": 4.25,
+            "z": 5.15
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.2,
+            "room": "Living & Dining",
+            "wall": "west",
+            "width": 1.4
+          },
+          {
+            "offset": 0.8,
+            "room": "Living & Dining",
+            "wall": "west",
+            "width": 1.4
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "wall": "east",
+            "width": 1.5
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "wall": "east",
+            "width": 0.9
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-041": {
+      "taskId": "SB-041",
+      "tierId": "T3_TWO_BED_FAMILY",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 47334.31,
+      "outputTokens": 14113,
+      "inputTokens": 25143,
+      "totalTokens": 39256,
+      "conversationId": "4161733e-8cf5-4704-aed2-d3bbe8277d6f",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.12,
+            "room": "Living & Dining Hall",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.28,
+            "room": "Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.85
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.85
+          },
+          {
+            "offset": 0.4,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.8
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2.2,
+            "kind": "sofa",
+            "room": "Living & Dining Hall",
+            "w": 0.9,
+            "x": 0.6,
+            "z": 3.9
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Master Bedroom",
+            "w": 1.6,
+            "x": 7.4,
+            "z": 1.95
+          },
+          {
+            "d": 1.5,
+            "kind": "bed",
+            "room": "Second Bedroom",
+            "w": 2,
+            "x": 8.65,
+            "z": 4
+          },
+          {
+            "d": 1,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 0.6,
+            "x": 9.35,
+            "z": 6.8
+          }
+        ],
+        "rooms": [
+          {
+            "d": 7.8,
+            "name": "Living & Dining Hall",
+            "role": "living",
+            "w": 4.7,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 3.1,
+            "name": "Master Bedroom",
+            "role": "bedroom",
+            "w": 5.1,
+            "x": 4.7,
+            "z": 0
+          },
+          {
+            "d": 2.7,
+            "name": "Second Bedroom",
+            "role": "bedroom",
+            "w": 5.1,
+            "x": 4.7,
+            "z": 3.1
+          },
+          {
+            "d": 2,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 5.1,
+            "x": 4.7,
+            "z": 5.8
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.65,
+            "room": "Living & Dining Hall",
+            "wall": "west",
+            "width": 1.8
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "wall": "east",
+            "width": 1.5
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "wall": "east",
+            "width": 1.2
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "wall": "east",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-046": {
+      "taskId": "SB-046",
+      "tierId": "T3_TWO_BED_FAMILY",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 51993.57,
+      "outputTokens": 15181,
+      "inputTokens": 25149,
+      "totalTokens": 40330,
+      "conversationId": "95dceaff-2cc6-429f-b874-82b4b1896526",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.2,
+            "room": "Living & Dining Hall",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.85
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.85
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.8
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2.2,
+            "kind": "sofa",
+            "room": "Living & Dining Hall",
+            "w": 0.9,
+            "x": 0.52,
+            "z": 5.4
+          },
+          {
+            "d": 1.6,
+            "kind": "bed",
+            "room": "Master Bedroom",
+            "w": 2,
+            "x": 8.88,
+            "z": 1.735
+          },
+          {
+            "d": 1.4,
+            "kind": "bed",
+            "room": "Second Bedroom",
+            "w": 2,
+            "x": 8.88,
+            "z": 4.24
+          },
+          {
+            "d": 0.55,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 1.2,
+            "x": 9.2,
+            "z": 6.465
+          }
+        ],
+        "rooms": [
+          {
+            "d": 8.27,
+            "name": "Living & Dining Hall",
+            "role": "living",
+            "w": 4.4,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 3.47,
+            "name": "Master Bedroom",
+            "role": "bedroom",
+            "w": 5.55,
+            "x": 4.4,
+            "z": 0
+          },
+          {
+            "d": 2.65,
+            "name": "Second Bedroom",
+            "role": "bedroom",
+            "w": 5.55,
+            "x": 4.4,
+            "z": 3.47
+          },
+          {
+            "d": 2.15,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 5.55,
+            "x": 4.4,
+            "z": 6.12
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.65,
+            "room": "Living & Dining Hall",
+            "wall": "west",
+            "width": 2
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "wall": "east",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "wall": "east",
+            "width": 1.4
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "wall": "east",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-051": {
+      "taskId": "SB-051",
+      "tierId": "T3_TWO_BED_FAMILY",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 42700.33,
+      "outputTokens": 12299,
+      "inputTokens": 25154,
+      "totalTokens": 37453,
+      "conversationId": "ef96e062-f0d7-4745-b16e-d100ffd2b215",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Living & Dining Hall",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.85
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.85
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.85
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Living & Dining Hall",
+            "w": 2,
+            "x": 2.35,
+            "z": 2
+          },
+          {
+            "d": 1.6,
+            "kind": "bed",
+            "room": "Master Bedroom",
+            "w": 2,
+            "x": 7.8,
+            "z": 1.75
+          },
+          {
+            "d": 1.2,
+            "kind": "bed",
+            "room": "Second Bedroom",
+            "w": 2,
+            "x": 7.8,
+            "z": 5.02
+          },
+          {
+            "d": 1.1,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 0.6,
+            "x": 9.73,
+            "z": 7.64
+          }
+        ],
+        "rooms": [
+          {
+            "d": 8.74,
+            "name": "Living & Dining Hall",
+            "role": "living",
+            "w": 4.7,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 3.5,
+            "name": "Master Bedroom",
+            "role": "bedroom",
+            "w": 5.4,
+            "x": 4.7,
+            "z": 0
+          },
+          {
+            "d": 3.04,
+            "name": "Second Bedroom",
+            "role": "bedroom",
+            "w": 5.4,
+            "x": 4.7,
+            "z": 3.5
+          },
+          {
+            "d": 2.2,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 5.4,
+            "x": 4.7,
+            "z": 6.54
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.2,
+            "room": "Living & Dining Hall",
+            "wall": "west",
+            "width": 1.4
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "wall": "east",
+            "width": 1.5
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "wall": "east",
+            "width": 1.5
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "wall": "east",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-056": {
+      "taskId": "SB-056",
+      "tierId": "T3_TWO_BED_FAMILY",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 27029.74,
+      "outputTokens": 7494,
+      "inputTokens": 25144,
+      "totalTokens": 32638,
+      "conversationId": "e5eba56c-43aa-4ef0-ba0b-2ece142a687e",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Living & Dining Hall",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.85
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.85
+          },
+          {
+            "offset": 0.35,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.8
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2.1,
+            "kind": "sofa",
+            "room": "Living & Dining Hall",
+            "w": 0.95,
+            "x": 0.6,
+            "z": 4.6
+          },
+          {
+            "d": 1.6,
+            "kind": "bed",
+            "room": "Master Bedroom",
+            "w": 2,
+            "x": 9.15,
+            "z": 1.8
+          },
+          {
+            "d": 1.2,
+            "kind": "bed",
+            "room": "Second Bedroom",
+            "w": 1.9,
+            "x": 9.2,
+            "z": 5.1
+          },
+          {
+            "d": 0.55,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 1.2,
+            "x": 9,
+            "z": 8.8
+          }
+        ],
+        "rooms": [
+          {
+            "d": 9.21,
+            "name": "Living & Dining Hall",
+            "role": "living",
+            "w": 5,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 3.6,
+            "name": "Master Bedroom",
+            "role": "bedroom",
+            "w": 5.25,
+            "x": 5,
+            "z": 0
+          },
+          {
+            "d": 3,
+            "name": "Second Bedroom",
+            "role": "bedroom",
+            "w": 5.25,
+            "x": 5,
+            "z": 3.6
+          },
+          {
+            "d": 2.61,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 5.25,
+            "x": 5,
+            "z": 6.6
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.5,
+            "room": "Living & Dining Hall",
+            "wall": "west",
+            "width": 1.8
+          },
+          {
+            "offset": 0.5,
+            "room": "Living & Dining Hall",
+            "wall": "north",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "wall": "east",
+            "width": 1.5
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "wall": "east",
+            "width": 1.4
+          },
+          {
+            "offset": 0.35,
+            "room": "Bathroom",
+            "wall": "north",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-061": {
+      "taskId": "SB-061",
+      "tierId": "T4_ADA_ACCESSIBLE",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 49877.4,
+      "outputTokens": 14983,
+      "inputTokens": 25148,
+      "totalTokens": 40131,
+      "conversationId": "1cc5a32b-087d-4d68-a093-ffaca0dce818",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.15,
+            "room": "Accessible Living & Dining",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.95
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.95
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Second Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.95
+          },
+          {
+            "offset": 0.5,
+            "room": "ADA Accessible Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.95
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2.1,
+            "kind": "sofa",
+            "room": "Accessible Living & Dining",
+            "w": 0.95,
+            "x": 0.56,
+            "z": 4.5
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Accessible Master Bedroom",
+            "w": 1.6,
+            "x": 8.6,
+            "z": 1.09
+          },
+          {
+            "d": 1.4,
+            "kind": "bed",
+            "room": "Accessible Second Bedroom",
+            "w": 2,
+            "x": 9.31,
+            "z": 4.09
+          },
+          {
+            "d": 0.55,
+            "kind": "vanity",
+            "room": "ADA Accessible Bathroom",
+            "w": 1.2,
+            "x": 9,
+            "z": 7.83
+          }
+        ],
+        "rooms": [
+          {
+            "d": 8.2,
+            "name": "Accessible Living & Dining",
+            "role": "living",
+            "w": 4.6,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 3.3,
+            "name": "Accessible Master Bedroom",
+            "role": "bedroom",
+            "w": 5.8,
+            "x": 4.6,
+            "z": 0
+          },
+          {
+            "d": 2.7,
+            "name": "Accessible Second Bedroom",
+            "role": "bedroom",
+            "w": 5.8,
+            "x": 4.6,
+            "z": 3.3
+          },
+          {
+            "d": 2.2,
+            "name": "ADA Accessible Bathroom",
+            "role": "bathroom",
+            "w": 5.8,
+            "x": 4.6,
+            "z": 6
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.8,
+            "room": "Accessible Living & Dining",
+            "wall": "west",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "wall": "east",
+            "width": 1.4
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Second Bedroom",
+            "wall": "east",
+            "width": 1.4
+          },
+          {
+            "offset": 0.5,
+            "room": "ADA Accessible Bathroom",
+            "wall": "east",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-066": {
+      "taskId": "SB-066",
+      "tierId": "T4_ADA_ACCESSIBLE",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 53023.82,
+      "outputTokens": 16649,
+      "inputTokens": 25163,
+      "totalTokens": 41812,
+      "conversationId": "4c4150b9-bd77-450b-b0f8-17db1a0334fd",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Accessible Living & Dining",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.92
+          },
+          {
+            "offset": 0.3,
+            "room": "Accessible Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.92
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Second Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.92
+          },
+          {
+            "offset": 0.5,
+            "room": "ADA Accessible Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.92
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2.2,
+            "kind": "sofa",
+            "room": "Accessible Living & Dining",
+            "w": 0.9,
+            "x": 0.55,
+            "z": 1.6
+          },
+          {
+            "d": 2.05,
+            "kind": "bed",
+            "room": "Accessible Master Bedroom",
+            "w": 1.6,
+            "x": 8.5,
+            "z": 1.12
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Accessible Second Bedroom",
+            "w": 1.5,
+            "x": 8.55,
+            "z": 4.5
+          },
+          {
+            "d": 0.55,
+            "kind": "vanity",
+            "room": "ADA Accessible Bathroom",
+            "w": 1.2,
+            "x": 8.5,
+            "z": 8.3
+          }
+        ],
+        "rooms": [
+          {
+            "d": 8.67,
+            "name": "Accessible Living & Dining",
+            "role": "living",
+            "w": 4.5,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 3.4,
+            "name": "Accessible Master Bedroom",
+            "role": "bedroom",
+            "w": 6.05,
+            "x": 4.5,
+            "z": 0
+          },
+          {
+            "d": 3.27,
+            "name": "Accessible Second Bedroom",
+            "role": "bedroom",
+            "w": 6.05,
+            "x": 4.5,
+            "z": 3.4
+          },
+          {
+            "d": 2,
+            "name": "ADA Accessible Bathroom",
+            "role": "bathroom",
+            "w": 6.05,
+            "x": 4.5,
+            "z": 6.67
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.18,
+            "room": "Accessible Living & Dining",
+            "wall": "west",
+            "width": 1.4
+          },
+          {
+            "offset": 0.8,
+            "room": "Accessible Living & Dining",
+            "wall": "west",
+            "width": 1.6
+          },
+          {
+            "offset": 0.55,
+            "room": "Accessible Master Bedroom",
+            "wall": "east",
+            "width": 1.6
+          },
+          {
+            "offset": 0.55,
+            "room": "Accessible Second Bedroom",
+            "wall": "east",
+            "width": 1.5
+          },
+          {
+            "offset": 0.5,
+            "room": "ADA Accessible Bathroom",
+            "wall": "east",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-071": {
+      "taskId": "SB-071",
+      "tierId": "T4_ADA_ACCESSIBLE",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 41679.12,
+      "outputTokens": 12430,
+      "inputTokens": 25155,
+      "totalTokens": 37585,
+      "conversationId": "2bf6971f-b6a7-4ec4-aa51-73ab88ef6074",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Accessible Living & Dining",
+            "swing": "inward",
+            "wall": "south",
+            "width": 1
+          },
+          {
+            "offset": 0.7,
+            "room": "Accessible Master Bedroom",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.95
+          },
+          {
+            "offset": 0.5,
+            "room": "ADA Accessible Bathroom",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.95
+          },
+          {
+            "offset": 0.3,
+            "room": "Accessible Second Bedroom",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.95
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2.2,
+            "kind": "sofa",
+            "room": "Accessible Living & Dining",
+            "w": 0.95,
+            "x": 0.555,
+            "z": 2.25
+          },
+          {
+            "d": 1.6,
+            "kind": "bed",
+            "room": "Accessible Master Bedroom",
+            "w": 2,
+            "x": 1.08,
+            "z": 7.3
+          },
+          {
+            "d": 1,
+            "kind": "vanity",
+            "room": "ADA Accessible Bathroom",
+            "w": 0.55,
+            "x": 4.655,
+            "z": 8.2
+          },
+          {
+            "d": 1.45,
+            "kind": "bed",
+            "room": "Accessible Second Bedroom",
+            "w": 1.9,
+            "x": 9.67,
+            "z": 7.35
+          }
+        ],
+        "rooms": [
+          {
+            "d": 4.5,
+            "name": "Accessible Living & Dining",
+            "role": "living",
+            "w": 10.7,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 4.64,
+            "name": "Accessible Master Bedroom",
+            "role": "bedroom",
+            "w": 4.3,
+            "x": 0,
+            "z": 4.5
+          },
+          {
+            "d": 4.64,
+            "name": "ADA Accessible Bathroom",
+            "role": "bathroom",
+            "w": 2.5,
+            "x": 4.3,
+            "z": 4.5
+          },
+          {
+            "d": 4.64,
+            "name": "Accessible Second Bedroom",
+            "role": "bedroom",
+            "w": 3.9,
+            "x": 6.8,
+            "z": 4.5
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.22,
+            "room": "Accessible Living & Dining",
+            "wall": "south",
+            "width": 2.2
+          },
+          {
+            "offset": 0.78,
+            "room": "Accessible Living & Dining",
+            "wall": "south",
+            "width": 2.2
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Living & Dining",
+            "wall": "east",
+            "width": 1.8
+          },
+          {
+            "offset": 0.65,
+            "room": "Accessible Master Bedroom",
+            "wall": "north",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "ADA Accessible Bathroom",
+            "wall": "north",
+            "width": 1
+          },
+          {
+            "offset": 0.35,
+            "room": "Accessible Second Bedroom",
+            "wall": "north",
+            "width": 1.5
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-076": {
+      "taskId": "SB-076",
+      "tierId": "T4_ADA_ACCESSIBLE",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 46306.7,
+      "outputTokens": 13886,
+      "inputTokens": 25163,
+      "totalTokens": 39049,
+      "conversationId": "56eb6bc3-87ad-486b-8d7b-2e67b00120d3",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Accessible Living & Dining",
+            "swing": "inward",
+            "wall": "west",
+            "width": 1
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.95
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Second Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.95
+          },
+          {
+            "offset": 0.5,
+            "room": "ADA Accessible Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.95
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.94,
+            "kind": "sofa",
+            "room": "Accessible Living & Dining",
+            "w": 2.2,
+            "x": 2.3,
+            "z": 0.55
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Accessible Master Bedroom",
+            "w": 1.6,
+            "x": 8.8,
+            "z": 1.08
+          },
+          {
+            "d": 1.95,
+            "kind": "bed",
+            "room": "Accessible Second Bedroom",
+            "w": 1.4,
+            "x": 8.8,
+            "z": 4.85
+          },
+          {
+            "d": 0.55,
+            "kind": "vanity",
+            "room": "ADA Accessible Bathroom",
+            "w": 1.2,
+            "x": 7.5,
+            "z": 7.35
+          }
+        ],
+        "rooms": [
+          {
+            "d": 9.61,
+            "name": "Accessible Living & Dining",
+            "role": "living",
+            "w": 4.6,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 3.8,
+            "name": "Accessible Master Bedroom",
+            "role": "bedroom",
+            "w": 6.25,
+            "x": 4.6,
+            "z": 0
+          },
+          {
+            "d": 3.2,
+            "name": "Accessible Second Bedroom",
+            "role": "bedroom",
+            "w": 6.25,
+            "x": 4.6,
+            "z": 3.8
+          },
+          {
+            "d": 2.61,
+            "name": "ADA Accessible Bathroom",
+            "role": "bathroom",
+            "w": 6.25,
+            "x": 4.6,
+            "z": 7
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.2,
+            "room": "Accessible Living & Dining",
+            "wall": "west",
+            "width": 1.6
+          },
+          {
+            "offset": 0.8,
+            "room": "Accessible Living & Dining",
+            "wall": "west",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "wall": "east",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Second Bedroom",
+            "wall": "east",
+            "width": 1.4
+          },
+          {
+            "offset": 0.5,
+            "room": "ADA Accessible Bathroom",
+            "wall": "east",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-081": {
+      "taskId": "SB-081",
+      "tierId": "T5_HIGH_DENSITY_CORE",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 72152.88,
+      "outputTokens": 22337,
+      "inputTokens": 25162,
+      "totalTokens": 47499,
+      "conversationId": "e1bfa21a-12da-48db-acf6-dac014fd5d4d",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.25,
+            "room": "Core Living & Dining",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.95
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Wet-Core Ventilated Bathroom",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.9
+          },
+          {
+            "offset": 0.14,
+            "room": "Home Study",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.95
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.95,
+            "kind": "sofa",
+            "room": "Core Living & Dining",
+            "w": 2.2,
+            "x": 4.8,
+            "z": 0.55
+          },
+          {
+            "d": 1.5,
+            "kind": "bed",
+            "room": "Second Bedroom",
+            "w": 2,
+            "x": 1.08,
+            "z": 7.95
+          },
+          {
+            "d": 1,
+            "kind": "vanity",
+            "room": "Wet-Core Ventilated Bathroom",
+            "w": 0.56,
+            "x": 3.96,
+            "z": 7.9
+          },
+          {
+            "d": 1.6,
+            "kind": "bed",
+            "room": "Accessible Master Bedroom",
+            "w": 2,
+            "x": 10.52,
+            "z": 2.25
+          }
+        ],
+        "rooms": [
+          {
+            "d": 4.5,
+            "name": "Core Living & Dining",
+            "role": "living",
+            "w": 7.5,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 4.5,
+            "name": "Accessible Master Bedroom",
+            "role": "bedroom",
+            "w": 4.1,
+            "x": 7.5,
+            "z": 0
+          },
+          {
+            "d": 4.3,
+            "name": "Second Bedroom",
+            "role": "bedroom",
+            "w": 3.6,
+            "x": 0,
+            "z": 4.5
+          },
+          {
+            "d": 4.3,
+            "name": "Wet-Core Ventilated Bathroom",
+            "role": "bathroom",
+            "w": 2.3,
+            "x": 3.6,
+            "z": 4.5
+          },
+          {
+            "d": 4.3,
+            "name": "Home Study",
+            "role": "study",
+            "w": 5.7,
+            "x": 5.9,
+            "z": 4.5
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.5,
+            "room": "Core Living & Dining",
+            "wall": "west",
+            "width": 1.8
+          },
+          {
+            "offset": 0.78,
+            "room": "Second Bedroom",
+            "wall": "north",
+            "width": 1.1
+          },
+          {
+            "offset": 0.5,
+            "room": "Wet-Core Ventilated Bathroom",
+            "wall": "north",
+            "width": 1
+          },
+          {
+            "offset": 0.5,
+            "room": "Home Study",
+            "wall": "north",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "wall": "south",
+            "width": 1.5
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-086": {
+      "taskId": "SB-086",
+      "tierId": "T5_HIGH_DENSITY_CORE",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 73934.02,
+      "outputTokens": 22549,
+      "inputTokens": 25181,
+      "totalTokens": 47730,
+      "conversationId": "b537fd2a-0e30-43ee-9fd9-4a34fb020c18",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Core Living & Dining",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.95
+          },
+          {
+            "offset": 0.2,
+            "room": "Accessible Master Bedroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.9
+          },
+          {
+            "offset": 0.2,
+            "room": "Second Bedroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.9
+          },
+          {
+            "offset": 0.2,
+            "room": "Home Study",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.2,
+            "room": "Wet-Core Ventilated Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2,
+            "kind": "sofa",
+            "room": "Core Living & Dining",
+            "w": 0.96,
+            "x": 4.55,
+            "z": 3.45
+          },
+          {
+            "d": 1.6,
+            "kind": "bed",
+            "room": "Accessible Master Bedroom",
+            "w": 2,
+            "x": 1.07,
+            "z": 2.5
+          },
+          {
+            "d": 1.5,
+            "kind": "bed",
+            "room": "Second Bedroom",
+            "w": 2,
+            "x": 1.07,
+            "z": 7.16
+          },
+          {
+            "d": 0.6,
+            "kind": "vanity",
+            "room": "Wet-Core Ventilated Bathroom",
+            "w": 1.2,
+            "x": 10.1,
+            "z": 8.95
+          }
+        ],
+        "rooms": [
+          {
+            "d": 9.32,
+            "name": "Core Living & Dining",
+            "role": "living",
+            "w": 4.38,
+            "x": 4,
+            "z": 0
+          },
+          {
+            "d": 5,
+            "name": "Accessible Master Bedroom",
+            "role": "bedroom",
+            "w": 4,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 4.32,
+            "name": "Second Bedroom",
+            "role": "bedroom",
+            "w": 4,
+            "x": 0,
+            "z": 5
+          },
+          {
+            "d": 5,
+            "name": "Home Study",
+            "role": "study",
+            "w": 3.4,
+            "x": 8.38,
+            "z": 0
+          },
+          {
+            "d": 4.32,
+            "name": "Wet-Core Ventilated Bathroom",
+            "role": "bathroom",
+            "w": 3.4,
+            "x": 8.38,
+            "z": 5
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.5,
+            "room": "Core Living & Dining",
+            "wall": "north",
+            "width": 1.8
+          },
+          {
+            "offset": 0.82,
+            "room": "Accessible Master Bedroom",
+            "wall": "west",
+            "width": 1.2
+          },
+          {
+            "offset": 0.8,
+            "room": "Second Bedroom",
+            "wall": "west",
+            "width": 1
+          },
+          {
+            "offset": 0.5,
+            "room": "Home Study",
+            "wall": "east",
+            "width": 1.5
+          },
+          {
+            "offset": 0.5,
+            "room": "Wet-Core Ventilated Bathroom",
+            "wall": "east",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-091": {
+      "taskId": "SB-091",
+      "tierId": "T5_HIGH_DENSITY_CORE",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 65165.3,
+      "outputTokens": 18731,
+      "inputTokens": 25174,
+      "totalTokens": 43905,
+      "conversationId": "b5b5909f-ac7c-40be-aa5e-adbaa309e080",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Core Living & Dining",
+            "swing": "inward",
+            "wall": "south",
+            "width": 1
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.95
+          },
+          {
+            "offset": 0.5,
+            "room": "Home Study",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.95
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.95
+          },
+          {
+            "offset": 0.5,
+            "room": "Wet-Core Ventilated Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.95
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.95,
+            "kind": "sofa",
+            "room": "Core Living & Dining",
+            "w": 2.2,
+            "x": 5.95,
+            "z": 4.2
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Accessible Master Bedroom",
+            "w": 1.6,
+            "x": 1.85,
+            "z": 1.08
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Second Bedroom",
+            "w": 1.5,
+            "x": 10.08,
+            "z": 1.08
+          },
+          {
+            "d": 0.55,
+            "kind": "vanity",
+            "room": "Wet-Core Ventilated Bathroom",
+            "w": 1.2,
+            "x": 10.5,
+            "z": 5.86
+          }
+        ],
+        "rooms": [
+          {
+            "d": 5.7,
+            "name": "Accessible Master Bedroom",
+            "role": "bedroom",
+            "w": 3.7,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 4.14,
+            "name": "Home Study",
+            "role": "study",
+            "w": 3.7,
+            "x": 0,
+            "z": 5.7
+          },
+          {
+            "d": 9.84,
+            "name": "Core Living & Dining",
+            "role": "living",
+            "w": 4.5,
+            "x": 3.7,
+            "z": 0
+          },
+          {
+            "d": 5.5,
+            "name": "Second Bedroom",
+            "role": "bedroom",
+            "w": 3.76,
+            "x": 8.2,
+            "z": 0
+          },
+          {
+            "d": 4.34,
+            "name": "Wet-Core Ventilated Bathroom",
+            "role": "bathroom",
+            "w": 3.76,
+            "x": 8.2,
+            "z": 5.5
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.5,
+            "room": "Core Living & Dining",
+            "wall": "north",
+            "width": 1.8
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "wall": "west",
+            "width": 1.5
+          },
+          {
+            "offset": 0.5,
+            "room": "Home Study",
+            "wall": "west",
+            "width": 1.4
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "wall": "east",
+            "width": 1.5
+          },
+          {
+            "offset": 0.5,
+            "room": "Wet-Core Ventilated Bathroom",
+            "wall": "east",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-096": {
+      "taskId": "SB-096",
+      "tierId": "T5_HIGH_DENSITY_CORE",
+      "modelTier": "flash",
+      "mode": "raw",
+      "wallLatencyMs": 60411.33,
+      "outputTokens": 18863,
+      "inputTokens": 25185,
+      "totalTokens": 44048,
+      "conversationId": "50d678e3-440e-49fd-9c24-9ad788b5ddc5",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.15,
+            "room": "Core Living & Dining",
+            "swing": "inward",
+            "wall": "north",
+            "width": 1
+          },
+          {
+            "offset": 0.75,
+            "room": "Accessible Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "swing": "inward",
+            "wall": "north",
+            "width": 0.9
+          },
+          {
+            "offset": 0.4,
+            "room": "Wet-Core Ventilated Bathroom",
+            "swing": "inward",
+            "wall": "north",
+            "width": 0.9
+          },
+          {
+            "offset": 0.13,
+            "room": "Home Study",
+            "swing": "inward",
+            "wall": "north",
+            "width": 0.9
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 1,
+            "kind": "sofa",
+            "room": "Core Living & Dining",
+            "w": 2.4,
+            "x": 4.4,
+            "z": 0.57
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Accessible Master Bedroom",
+            "w": 1.8,
+            "x": 9.92,
+            "z": 1.07
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Second Bedroom",
+            "w": 1.5,
+            "x": 1.9,
+            "z": 9.29
+          },
+          {
+            "d": 1,
+            "kind": "vanity",
+            "room": "Wet-Core Ventilated Bathroom",
+            "w": 0.55,
+            "x": 4.145,
+            "z": 8.8
+          }
+        ],
+        "rooms": [
+          {
+            "d": 5.39,
+            "name": "Core Living & Dining",
+            "role": "living",
+            "w": 7.7,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 5.39,
+            "name": "Accessible Master Bedroom",
+            "role": "bedroom",
+            "w": 4.44,
+            "x": 7.7,
+            "z": 0
+          },
+          {
+            "d": 4.97,
+            "name": "Second Bedroom",
+            "role": "bedroom",
+            "w": 3.8,
+            "x": 0,
+            "z": 5.39
+          },
+          {
+            "d": 4.97,
+            "name": "Wet-Core Ventilated Bathroom",
+            "role": "bathroom",
+            "w": 2.4,
+            "x": 3.8,
+            "z": 5.39
+          },
+          {
+            "d": 4.97,
+            "name": "Home Study",
+            "role": "study",
+            "w": 5.94,
+            "x": 6.2,
+            "z": 5.39
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.5,
+            "room": "Core Living & Dining",
+            "wall": "west",
+            "width": 2
+          },
+          {
+            "offset": 0.65,
+            "room": "Core Living & Dining",
+            "wall": "north",
+            "width": 2
+          },
+          {
+            "offset": 0.6,
+            "room": "Accessible Master Bedroom",
+            "wall": "east",
+            "width": 1.6
+          },
+          {
+            "offset": 0.35,
+            "room": "Second Bedroom",
+            "wall": "west",
+            "width": 1.5
+          },
+          {
+            "offset": 0.5,
+            "room": "Wet-Core Ventilated Bathroom",
+            "wall": "south",
+            "width": 1
+          },
+          {
+            "offset": 0.5,
+            "room": "Home Study",
+            "wall": "south",
+            "width": 1.8
+          },
+          {
+            "offset": 0.5,
+            "room": "Home Study",
+            "wall": "east",
+            "width": 1.6
+          }
+        ]
+      },
+      "error": null
+    }
+  },
+  "pro_raw": {
+    "SB-001": {
+      "taskId": "SB-001",
+      "tierId": "T1_STUDIO_COMPACT",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 112543.59,
+      "outputTokens": 37122,
+      "inputTokens": 24401,
+      "totalTokens": 61523,
+      "conversationId": "00783c33-e821-4cb7-b2bf-ae0f094d857f",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Studio Living & Sleeping",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.9
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Studio Living & Sleeping",
+            "w": 1.7,
+            "x": 4.1,
+            "z": 0.53
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Studio Living & Sleeping",
+            "w": 1.5,
+            "x": 4.1,
+            "z": 4.52
+          },
+          {
+            "d": 1,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 0.5,
+            "x": 0.33,
+            "z": 2.8
+          }
+        ],
+        "rooms": [
+          {
+            "d": 5.6,
+            "name": "Studio Living & Sleeping",
+            "role": "living",
+            "w": 3.6,
+            "x": 2.4,
+            "z": 0
+          },
+          {
+            "d": 5.6,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 2.4,
+            "x": 0,
+            "z": 0
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.15,
+            "room": "Studio Living & Sleeping",
+            "wall": "east",
+            "width": 1.1
+          },
+          {
+            "offset": 0.76,
+            "room": "Studio Living & Sleeping",
+            "wall": "east",
+            "width": 1.1
+          },
+          {
+            "offset": 0.76,
+            "room": "Bathroom",
+            "wall": "west",
+            "width": 1.1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-006": {
+      "taskId": "SB-006",
+      "tierId": "T1_STUDIO_COMPACT",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 102336.6,
+      "outputTokens": 31187,
+      "inputTokens": 24409,
+      "totalTokens": 55596,
+      "conversationId": "69d17577-0b8e-4254-9893-5249c41ebee2",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.25,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.9
+          },
+          {
+            "offset": 0.25,
+            "room": "Studio Living & Sleeping",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.9
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.54,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 0.9,
+            "x": 0.53,
+            "z": 5.67
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Studio Living & Sleeping",
+            "w": 1.6,
+            "x": 4.32,
+            "z": 4.94
+          },
+          {
+            "d": 1.8,
+            "kind": "sofa",
+            "room": "Studio Living & Sleeping",
+            "w": 0.9,
+            "x": 5.62,
+            "z": 2
+          }
+        ],
+        "rooms": [
+          {
+            "d": 6.02,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 2.5,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 6.02,
+            "name": "Studio Living & Sleeping",
+            "role": "living",
+            "w": 3.65,
+            "x": 2.5,
+            "z": 0
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "wall": "west",
+            "width": 1.2
+          },
+          {
+            "offset": 0.5,
+            "room": "Studio Living & Sleeping",
+            "wall": "east",
+            "width": 2.4
+          },
+          {
+            "offset": 0.7,
+            "room": "Studio Living & Sleeping",
+            "wall": "south",
+            "width": 0.85
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-011": {
+      "taskId": "SB-011",
+      "tierId": "T1_STUDIO_COMPACT",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 121447.1,
+      "outputTokens": 35166,
+      "inputTokens": 24410,
+      "totalTokens": 59576,
+      "conversationId": "5ce332a1-6232-424c-a122-b9a3a7e101a6",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Studio Living & Sleeping",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.9
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Studio Living & Sleeping",
+            "w": 1.5,
+            "x": 4.49,
+            "z": 5.36
+          },
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Studio Living & Sleeping",
+            "w": 1.9,
+            "x": 4.49,
+            "z": 0.53
+          },
+          {
+            "d": 0.56,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 1,
+            "x": 1.34,
+            "z": 6.08
+          }
+        ],
+        "rooms": [
+          {
+            "d": 6.44,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 2.67,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 6.44,
+            "name": "Studio Living & Sleeping",
+            "role": "living",
+            "w": 3.63,
+            "x": 2.67,
+            "z": 0
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.5,
+            "room": "Studio Living & Sleeping",
+            "wall": "south",
+            "width": 1.4
+          },
+          {
+            "offset": 0.5,
+            "room": "Studio Living & Sleeping",
+            "wall": "north",
+            "width": 1.4
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "wall": "west",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-016": {
+      "taskId": "SB-016",
+      "tierId": "T1_STUDIO_COMPACT",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 111277.93,
+      "outputTokens": 33176,
+      "inputTokens": 24399,
+      "totalTokens": 57575,
+      "conversationId": "c65661a6-af4a-45fc-a136-bdb22d1bd2f7",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Studio Living & Sleeping",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.9
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.54,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 1,
+            "x": 0.62,
+            "z": 6.47
+          },
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Studio Living & Sleeping",
+            "w": 2,
+            "x": 5.25,
+            "z": 0.57
+          },
+          {
+            "d": 1.6,
+            "kind": "bed",
+            "room": "Studio Living & Sleeping",
+            "w": 2,
+            "x": 5.33,
+            "z": 5.94
+          }
+        ],
+        "rooms": [
+          {
+            "d": 6.86,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 2.4,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 6.86,
+            "name": "Studio Living & Sleeping",
+            "role": "living",
+            "w": 4.05,
+            "x": 2.4,
+            "z": 0
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.3,
+            "room": "Bathroom",
+            "wall": "west",
+            "width": 1.2
+          },
+          {
+            "offset": 0.25,
+            "room": "Studio Living & Sleeping",
+            "wall": "east",
+            "width": 1
+          },
+          {
+            "offset": 0.3,
+            "room": "Studio Living & Sleeping",
+            "wall": "south",
+            "width": 1.2
+          },
+          {
+            "offset": 0.3,
+            "room": "Studio Living & Sleeping",
+            "wall": "north",
+            "width": 1.2
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-021": {
+      "taskId": "SB-021",
+      "tierId": "T2_ONE_BED_URBAN",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 116403.05,
+      "outputTokens": 34499,
+      "inputTokens": 24418,
+      "totalTokens": 58917,
+      "conversationId": "0b6e9713-4560-4f4c-bb95-b005fbca7881",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.2,
+            "room": "Living & Dining",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.72,
+            "room": "Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.45,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Living & Dining",
+            "w": 2,
+            "x": 2,
+            "z": 4.4
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Master Bedroom",
+            "w": 1.6,
+            "x": 6.3,
+            "z": 1.95
+          },
+          {
+            "d": 0.5,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 0.9,
+            "x": 6.65,
+            "z": 4.4
+          }
+        ],
+        "rooms": [
+          {
+            "d": 6.6,
+            "name": "Living & Dining",
+            "role": "living",
+            "w": 4.2,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 4,
+            "name": "Master Bedroom",
+            "role": "bedroom",
+            "w": 3.8,
+            "x": 4.2,
+            "z": 0
+          },
+          {
+            "d": 2.6,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 3.8,
+            "x": 4.2,
+            "z": 4
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.68,
+            "room": "Living & Dining",
+            "wall": "west",
+            "width": 1.8
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "wall": "east",
+            "width": 1.5
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "wall": "east",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-026": {
+      "taskId": "SB-026",
+      "tierId": "T2_ONE_BED_URBAN",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 107000.72,
+      "outputTokens": 32246,
+      "inputTokens": 24428,
+      "totalTokens": 56674,
+      "conversationId": "d470d6ad-8f55-4a3c-a476-a5621b58b989",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.18,
+            "room": "Living & Dining",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.7,
+            "room": "Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.45,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2.2,
+            "kind": "sofa",
+            "room": "Living & Dining",
+            "w": 0.9,
+            "x": 1.95,
+            "z": 4.5
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Master Bedroom",
+            "w": 1.6,
+            "x": 6.35,
+            "z": 1.09
+          },
+          {
+            "d": 0.5,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 0.9,
+            "x": 7.55,
+            "z": 4.99
+          }
+        ],
+        "rooms": [
+          {
+            "d": 7.05,
+            "name": "Living & Dining",
+            "role": "living",
+            "w": 4.5,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 4.65,
+            "name": "Master Bedroom",
+            "role": "bedroom",
+            "w": 3.65,
+            "x": 4.5,
+            "z": 0
+          },
+          {
+            "d": 2.4,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 3.65,
+            "x": 4.5,
+            "z": 4.65
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.6,
+            "room": "Living & Dining",
+            "wall": "west",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Living & Dining",
+            "wall": "south",
+            "width": 1.8
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "wall": "east",
+            "width": 1.5
+          },
+          {
+            "offset": 0.45,
+            "room": "Bathroom",
+            "wall": "east",
+            "width": 0.8
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-031": {
+      "taskId": "SB-031",
+      "tierId": "T2_ONE_BED_URBAN",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 101005.42,
+      "outputTokens": 33169,
+      "inputTokens": 24408,
+      "totalTokens": 57577,
+      "conversationId": "ae6faef6-549d-4889-9155-5d0ce5b67efe",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.16,
+            "room": "Living & Dining",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.65,
+            "room": "Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.42,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Living & Dining",
+            "w": 2.1,
+            "x": 2.05,
+            "z": 6.9
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Master Bedroom",
+            "w": 1.6,
+            "x": 6.55,
+            "z": 1.15
+          },
+          {
+            "d": 0.5,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 1.2,
+            "x": 6.6,
+            "z": 7.1
+          }
+        ],
+        "rooms": [
+          {
+            "d": 7.5,
+            "name": "Living & Dining",
+            "role": "living",
+            "w": 4.3,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 5,
+            "name": "Master Bedroom",
+            "role": "bedroom",
+            "w": 4,
+            "x": 4.3,
+            "z": 0
+          },
+          {
+            "d": 2.5,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 4,
+            "x": 4.3,
+            "z": 5
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.56,
+            "room": "Living & Dining",
+            "wall": "west",
+            "width": 2.4
+          },
+          {
+            "offset": 0.6,
+            "room": "Master Bedroom",
+            "wall": "east",
+            "width": 1.6
+          },
+          {
+            "offset": 0.44,
+            "room": "Bathroom",
+            "wall": "east",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-036": {
+      "taskId": "SB-036",
+      "tierId": "T2_ONE_BED_URBAN",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 115226.43,
+      "outputTokens": 35568,
+      "inputTokens": 24421,
+      "totalTokens": 59989,
+      "conversationId": "f5aa3b7e-ea97-425b-8fd0-58f029a85953",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.78,
+            "room": "Living & Dining",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.7,
+            "room": "Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Living & Dining",
+            "w": 2.2,
+            "x": 2.38,
+            "z": 0.54
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Master Bedroom",
+            "w": 1.6,
+            "x": 6.6,
+            "z": 1.09
+          },
+          {
+            "d": 0.56,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 1,
+            "x": 7.1,
+            "z": 5.52
+          }
+        ],
+        "rooms": [
+          {
+            "d": 7.95,
+            "name": "Living & Dining",
+            "role": "living",
+            "w": 4.75,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 5.15,
+            "name": "Master Bedroom",
+            "role": "bedroom",
+            "w": 3.7,
+            "x": 4.75,
+            "z": 0
+          },
+          {
+            "d": 2.8,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 3.7,
+            "x": 4.75,
+            "z": 5.15
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.2,
+            "room": "Living & Dining",
+            "wall": "west",
+            "width": 1.6
+          },
+          {
+            "offset": 0.52,
+            "room": "Living & Dining",
+            "wall": "west",
+            "width": 1.6
+          },
+          {
+            "offset": 0.58,
+            "room": "Master Bedroom",
+            "wall": "east",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "wall": "east",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-041": {
+      "taskId": "SB-041",
+      "tierId": "T3_TWO_BED_FAMILY",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 141601.02,
+      "outputTokens": 42215,
+      "inputTokens": 24438,
+      "totalTokens": 66653,
+      "conversationId": "cf795365-1a66-4e02-9ab7-c63cc4f80236",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.35,
+            "room": "Living & Dining Hall",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Living & Dining Hall",
+            "w": 2.2,
+            "x": 2.2,
+            "z": 0.57
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Master Bedroom",
+            "w": 1.8,
+            "x": 7.8,
+            "z": 1.12
+          },
+          {
+            "d": 1.4,
+            "kind": "bed",
+            "room": "Second Bedroom",
+            "w": 2,
+            "x": 7.7,
+            "z": 3.82
+          },
+          {
+            "d": 0.55,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 1,
+            "x": 8.45,
+            "z": 7.4
+          }
+        ],
+        "rooms": [
+          {
+            "d": 7.8,
+            "name": "Living & Dining Hall",
+            "role": "living",
+            "w": 4.4,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 3,
+            "name": "Master Bedroom",
+            "role": "bedroom",
+            "w": 5.4,
+            "x": 4.4,
+            "z": 0
+          },
+          {
+            "d": 2.55,
+            "name": "Second Bedroom",
+            "role": "bedroom",
+            "w": 5.4,
+            "x": 4.4,
+            "z": 3
+          },
+          {
+            "d": 2.25,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 5.4,
+            "x": 4.4,
+            "z": 5.55
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.66,
+            "room": "Living & Dining Hall",
+            "wall": "west",
+            "width": 2.2
+          },
+          {
+            "offset": 0.4,
+            "room": "Master Bedroom",
+            "wall": "east",
+            "width": 1.5
+          },
+          {
+            "offset": 0.42,
+            "room": "Second Bedroom",
+            "wall": "east",
+            "width": 1.2
+          },
+          {
+            "offset": 0.45,
+            "room": "Bathroom",
+            "wall": "east",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-046": {
+      "taskId": "SB-046",
+      "tierId": "T3_TWO_BED_FAMILY",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 120164.35,
+      "outputTokens": 36006,
+      "inputTokens": 24439,
+      "totalTokens": 60445,
+      "conversationId": "187af38b-9148-4c3c-9629-65eb8de9eadd",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.2,
+            "room": "Living & Dining Hall",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.96,
+            "kind": "sofa",
+            "room": "Living & Dining Hall",
+            "w": 2.2,
+            "x": 2.35,
+            "z": 7.67
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Master Bedroom",
+            "w": 1.6,
+            "x": 7.4,
+            "z": 1.12
+          },
+          {
+            "d": 1.4,
+            "kind": "bed",
+            "room": "Second Bedroom",
+            "w": 2,
+            "x": 8.83,
+            "z": 3.9
+          },
+          {
+            "d": 0.56,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 1.2,
+            "x": 8.4,
+            "z": 6.1
+          }
+        ],
+        "rooms": [
+          {
+            "d": 8.27,
+            "name": "Living & Dining Hall",
+            "role": "living",
+            "w": 4.7,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 3.1,
+            "name": "Master Bedroom",
+            "role": "bedroom",
+            "w": 5.25,
+            "x": 4.7,
+            "z": 0
+          },
+          {
+            "d": 2.6,
+            "name": "Second Bedroom",
+            "role": "bedroom",
+            "w": 5.25,
+            "x": 4.7,
+            "z": 3.1
+          },
+          {
+            "d": 2.57,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 5.25,
+            "x": 4.7,
+            "z": 5.7
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.65,
+            "room": "Living & Dining Hall",
+            "wall": "west",
+            "width": 2.4
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "wall": "east",
+            "width": 1.6
+          },
+          {
+            "offset": 0.75,
+            "room": "Second Bedroom",
+            "wall": "east",
+            "width": 0.85
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "wall": "east",
+            "width": 0.9
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-051": {
+      "taskId": "SB-051",
+      "tierId": "T3_TWO_BED_FAMILY",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 135381.95,
+      "outputTokens": 40833,
+      "inputTokens": 24444,
+      "totalTokens": 65277,
+      "conversationId": "ce722b21-7037-49db-bf5c-b97b0f50a9f0",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Living & Dining Hall",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.9
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Living & Dining Hall",
+            "w": 2.2,
+            "x": 2,
+            "z": 1.55
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Master Bedroom",
+            "w": 1.6,
+            "x": 2.1,
+            "z": 6.85
+          },
+          {
+            "d": 1.2,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 0.5,
+            "x": 6.2,
+            "z": 7.3
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Second Bedroom",
+            "w": 1.4,
+            "x": 8.35,
+            "z": 6.85
+          }
+        ],
+        "rooms": [
+          {
+            "d": 4.4,
+            "name": "Living & Dining Hall",
+            "role": "living",
+            "w": 10.1,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 4.34,
+            "name": "Master Bedroom",
+            "role": "bedroom",
+            "w": 4.2,
+            "x": 0,
+            "z": 4.4
+          },
+          {
+            "d": 4.34,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 2.4,
+            "x": 4.2,
+            "z": 4.4
+          },
+          {
+            "d": 4.34,
+            "name": "Second Bedroom",
+            "role": "bedroom",
+            "w": 3.5,
+            "x": 6.6,
+            "z": 4.4
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.23,
+            "room": "Living & Dining Hall",
+            "wall": "south",
+            "width": 2
+          },
+          {
+            "offset": 0.77,
+            "room": "Living & Dining Hall",
+            "wall": "south",
+            "width": 2
+          },
+          {
+            "offset": 0.5,
+            "room": "Living & Dining Hall",
+            "wall": "east",
+            "width": 1.8
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "wall": "north",
+            "width": 1.8
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "wall": "west",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "wall": "north",
+            "width": 0.8
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "wall": "north",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "wall": "east",
+            "width": 1.6
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-056": {
+      "taskId": "SB-056",
+      "tierId": "T3_TWO_BED_FAMILY",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 135008.54,
+      "outputTokens": 40933,
+      "inputTokens": 24444,
+      "totalTokens": 65377,
+      "conversationId": "53479ff6-19b9-4f49-bcf6-764e486d7de6",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.49,
+            "room": "Living & Dining Hall",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.5,
+            "room": "Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Living & Dining Hall",
+            "w": 2.2,
+            "x": 2.35,
+            "z": 7.85
+          },
+          {
+            "d": 1.4,
+            "kind": "bed",
+            "room": "Second Bedroom",
+            "w": 2,
+            "x": 8.2,
+            "z": 1.55
+          },
+          {
+            "d": 1.6,
+            "kind": "bed",
+            "room": "Master Bedroom",
+            "w": 2,
+            "x": 8.2,
+            "z": 4.93
+          },
+          {
+            "d": 0.76,
+            "kind": "vanity",
+            "room": "Bathroom",
+            "w": 0.6,
+            "x": 9.1,
+            "z": 7.98
+          }
+        ],
+        "rooms": [
+          {
+            "d": 9.21,
+            "name": "Living & Dining Hall",
+            "role": "living",
+            "w": 4.75,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 3.1,
+            "name": "Second Bedroom",
+            "role": "bedroom",
+            "w": 5.5,
+            "x": 4.75,
+            "z": 0
+          },
+          {
+            "d": 3.66,
+            "name": "Master Bedroom",
+            "role": "bedroom",
+            "w": 5.5,
+            "x": 4.75,
+            "z": 3.1
+          },
+          {
+            "d": 2.45,
+            "name": "Bathroom",
+            "role": "bathroom",
+            "w": 5.5,
+            "x": 4.75,
+            "z": 6.76
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.2,
+            "room": "Living & Dining Hall",
+            "wall": "west",
+            "width": 2.2
+          },
+          {
+            "offset": 0.78,
+            "room": "Living & Dining Hall",
+            "wall": "west",
+            "width": 1.8
+          },
+          {
+            "offset": 0.45,
+            "room": "Second Bedroom",
+            "wall": "east",
+            "width": 1.5
+          },
+          {
+            "offset": 0.45,
+            "room": "Master Bedroom",
+            "wall": "east",
+            "width": 1.8
+          },
+          {
+            "offset": 0.44,
+            "room": "Bathroom",
+            "wall": "east",
+            "width": 1.1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-061": {
+      "taskId": "SB-061",
+      "tierId": "T4_ADA_ACCESSIBLE",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 145125.56,
+      "outputTokens": 44042,
+      "inputTokens": 24456,
+      "totalTokens": 68498,
+      "conversationId": "1f793c2a-419a-447b-b740-7d59d7d29d4a",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Accessible Living & Dining",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.95
+          },
+          {
+            "offset": 0.25,
+            "room": "Accessible Master Bedroom",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.92
+          },
+          {
+            "offset": 0.5,
+            "room": "ADA Accessible Bathroom",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.92
+          },
+          {
+            "offset": 0.25,
+            "room": "Accessible Second Bedroom",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.92
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Accessible Living & Dining",
+            "w": 2.2,
+            "x": 2.2,
+            "z": 2.1
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Accessible Master Bedroom",
+            "w": 1.6,
+            "x": 2.2,
+            "z": 7.1
+          },
+          {
+            "d": 1,
+            "kind": "vanity",
+            "room": "ADA Accessible Bathroom",
+            "w": 0.6,
+            "x": 6.62,
+            "z": 6.5
+          },
+          {
+            "d": 1.9,
+            "kind": "bed",
+            "room": "Accessible Second Bedroom",
+            "w": 1.4,
+            "x": 8.7,
+            "z": 7.15
+          }
+        ],
+        "rooms": [
+          {
+            "d": 4.3,
+            "name": "Accessible Living & Dining",
+            "role": "living",
+            "w": 10.4,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 3.9,
+            "name": "Accessible Master Bedroom",
+            "role": "bedroom",
+            "w": 4.4,
+            "x": 0,
+            "z": 4.3
+          },
+          {
+            "d": 3.9,
+            "name": "ADA Accessible Bathroom",
+            "role": "bathroom",
+            "w": 2.6,
+            "x": 4.4,
+            "z": 4.3
+          },
+          {
+            "d": 3.9,
+            "name": "Accessible Second Bedroom",
+            "role": "bedroom",
+            "w": 3.4,
+            "x": 7,
+            "z": 4.3
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.5,
+            "room": "Accessible Living & Dining",
+            "wall": "west",
+            "width": 2
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Living & Dining",
+            "wall": "east",
+            "width": 2
+          },
+          {
+            "offset": 0.2,
+            "room": "Accessible Living & Dining",
+            "wall": "south",
+            "width": 1.8
+          },
+          {
+            "offset": 0.8,
+            "room": "Accessible Living & Dining",
+            "wall": "south",
+            "width": 1.8
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "wall": "west",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "ADA Accessible Bathroom",
+            "wall": "north",
+            "width": 1
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Second Bedroom",
+            "wall": "east",
+            "width": 1.5
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-066": {
+      "taskId": "SB-066",
+      "tierId": "T4_ADA_ACCESSIBLE",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 121444.84,
+      "outputTokens": 37316,
+      "inputTokens": 24453,
+      "totalTokens": 61769,
+      "conversationId": "6ab3ce31-04ab-4466-8496-777b766a7c18",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.35,
+            "room": "Accessible Living & Dining",
+            "swing": "inward",
+            "wall": "south",
+            "width": 1
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.95
+          },
+          {
+            "offset": 0.5,
+            "room": "ADA Accessible Bathroom",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.95
+          },
+          {
+            "offset": 0.25,
+            "room": "Accessible Second Bedroom",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.95
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Accessible Living & Dining",
+            "w": 2.2,
+            "x": 8,
+            "z": 0.57
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Accessible Master Bedroom",
+            "w": 1.6,
+            "x": 2.55,
+            "z": 7.55
+          },
+          {
+            "d": 0.54,
+            "kind": "vanity",
+            "room": "ADA Accessible Bathroom",
+            "w": 1.1,
+            "x": 6.25,
+            "z": 8.28
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Accessible Second Bedroom",
+            "w": 1.4,
+            "x": 8.75,
+            "z": 7.55
+          }
+        ],
+        "rooms": [
+          {
+            "d": 4.4,
+            "name": "Accessible Living & Dining",
+            "role": "living",
+            "w": 10.55,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 4.27,
+            "name": "Accessible Master Bedroom",
+            "role": "bedroom",
+            "w": 4.45,
+            "x": 0,
+            "z": 4.4
+          },
+          {
+            "d": 4.27,
+            "name": "ADA Accessible Bathroom",
+            "role": "bathroom",
+            "w": 2.5,
+            "x": 4.45,
+            "z": 4.4
+          },
+          {
+            "d": 4.27,
+            "name": "Accessible Second Bedroom",
+            "role": "bedroom",
+            "w": 3.6,
+            "x": 6.95,
+            "z": 4.4
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.14,
+            "room": "Accessible Living & Dining",
+            "wall": "south",
+            "width": 1.5
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Living & Dining",
+            "wall": "west",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Living & Dining",
+            "wall": "east",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "wall": "west",
+            "width": 1.4
+          },
+          {
+            "offset": 0.6,
+            "room": "ADA Accessible Bathroom",
+            "wall": "north",
+            "width": 0.8
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Second Bedroom",
+            "wall": "east",
+            "width": 1.4
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-071": {
+      "taskId": "SB-071",
+      "tierId": "T4_ADA_ACCESSIBLE",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 126324.69,
+      "outputTokens": 40820,
+      "inputTokens": 24445,
+      "totalTokens": 65265,
+      "conversationId": "3ddd6bc5-7a2d-4199-8e61-a9e5178daae4",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Accessible Living & Dining",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.95
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.95
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Second Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.95
+          },
+          {
+            "offset": 0.5,
+            "room": "ADA Accessible Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.95
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Accessible Living & Dining",
+            "w": 2.2,
+            "x": 2.6,
+            "z": 0.57
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Accessible Master Bedroom",
+            "w": 1.6,
+            "x": 8.85,
+            "z": 1.12
+          },
+          {
+            "d": 1.5,
+            "kind": "bed",
+            "room": "Accessible Second Bedroom",
+            "w": 2,
+            "x": 9.58,
+            "z": 4.43
+          },
+          {
+            "d": 0.6,
+            "kind": "vanity",
+            "room": "ADA Accessible Bathroom",
+            "w": 1.2,
+            "x": 9.9,
+            "z": 6.78
+          }
+        ],
+        "rooms": [
+          {
+            "d": 9.14,
+            "name": "Accessible Living & Dining",
+            "role": "living",
+            "w": 5.2,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 3.56,
+            "name": "Accessible Master Bedroom",
+            "role": "bedroom",
+            "w": 5.5,
+            "x": 5.2,
+            "z": 0
+          },
+          {
+            "d": 2.8,
+            "name": "Accessible Second Bedroom",
+            "role": "bedroom",
+            "w": 5.5,
+            "x": 5.2,
+            "z": 3.56
+          },
+          {
+            "d": 2.78,
+            "name": "ADA Accessible Bathroom",
+            "role": "bathroom",
+            "w": 5.5,
+            "x": 5.2,
+            "z": 6.36
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.2,
+            "room": "Accessible Living & Dining",
+            "wall": "west",
+            "width": 1.6
+          },
+          {
+            "offset": 0.75,
+            "room": "Accessible Living & Dining",
+            "wall": "west",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "wall": "east",
+            "width": 1.4
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Second Bedroom",
+            "wall": "east",
+            "width": 1.2
+          },
+          {
+            "offset": 0.5,
+            "room": "ADA Accessible Bathroom",
+            "wall": "east",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-076": {
+      "taskId": "SB-076",
+      "tierId": "T4_ADA_ACCESSIBLE",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 154647.98,
+      "outputTokens": 46710,
+      "inputTokens": 24458,
+      "totalTokens": 71168,
+      "conversationId": "f306e053-f16d-4b4d-8898-b59c72026cb0",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.2,
+            "room": "Accessible Living & Dining",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.95
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.92
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Second Bedroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.92
+          },
+          {
+            "offset": 0.5,
+            "room": "ADA Accessible Bathroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.92
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2.2,
+            "kind": "sofa",
+            "room": "Accessible Living & Dining",
+            "w": 0.9,
+            "x": 8.95,
+            "z": 5.1
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Accessible Master Bedroom",
+            "w": 1.6,
+            "x": 2.6,
+            "z": 1.1
+          },
+          {
+            "d": 1.9,
+            "kind": "bed",
+            "room": "Accessible Second Bedroom",
+            "w": 1.4,
+            "x": 2.5,
+            "z": 4.75
+          },
+          {
+            "d": 0.54,
+            "kind": "vanity",
+            "room": "ADA Accessible Bathroom",
+            "w": 1.2,
+            "x": 2.4,
+            "z": 9.24
+          }
+        ],
+        "rooms": [
+          {
+            "d": 9.61,
+            "name": "Accessible Living & Dining",
+            "role": "living",
+            "w": 5.25,
+            "x": 5.6,
+            "z": 0
+          },
+          {
+            "d": 3.71,
+            "name": "Accessible Master Bedroom",
+            "role": "bedroom",
+            "w": 5.6,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 3,
+            "name": "Accessible Second Bedroom",
+            "role": "bedroom",
+            "w": 5.6,
+            "x": 0,
+            "z": 3.71
+          },
+          {
+            "d": 2.9,
+            "name": "ADA Accessible Bathroom",
+            "role": "bathroom",
+            "w": 5.6,
+            "x": 0,
+            "z": 6.71
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.5,
+            "room": "Accessible Living & Dining",
+            "wall": "east",
+            "width": 1.6
+          },
+          {
+            "offset": 0.78,
+            "room": "Accessible Living & Dining",
+            "wall": "east",
+            "width": 1.4
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "wall": "west",
+            "width": 1.4
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Second Bedroom",
+            "wall": "west",
+            "width": 1.2
+          },
+          {
+            "offset": 0.5,
+            "room": "ADA Accessible Bathroom",
+            "wall": "west",
+            "width": 1
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-081": {
+      "taskId": "SB-081",
+      "tierId": "T5_HIGH_DENSITY_CORE",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 199120.55,
+      "outputTokens": 59016,
+      "inputTokens": 24474,
+      "totalTokens": 83490,
+      "conversationId": "45571f6f-ce10-431e-be8c-5d04007d54a9",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Core Living & Dining",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.92
+          },
+          {
+            "offset": 0.6,
+            "room": "Wet-Core Ventilated Bathroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.92
+          },
+          {
+            "offset": 0.5,
+            "room": "Home Study",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.92
+          },
+          {
+            "offset": 0.22,
+            "room": "Accessible Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.92
+          },
+          {
+            "offset": 0.7,
+            "room": "Second Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.92
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2.2,
+            "kind": "sofa",
+            "room": "Core Living & Dining",
+            "w": 0.9,
+            "x": 6.77,
+            "z": 4.2
+          },
+          {
+            "d": 0.56,
+            "kind": "vanity",
+            "room": "Wet-Core Ventilated Bathroom",
+            "w": 1,
+            "x": 1.55,
+            "z": 0.36
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Accessible Master Bedroom",
+            "w": 1.6,
+            "x": 9.45,
+            "z": 3.62
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Second Bedroom",
+            "w": 1.5,
+            "x": 9.45,
+            "z": 5.78
+          }
+        ],
+        "rooms": [
+          {
+            "d": 3.6,
+            "name": "Wet-Core Ventilated Bathroom",
+            "role": "bathroom",
+            "w": 3.2,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 5.2,
+            "name": "Home Study",
+            "role": "study",
+            "w": 3.2,
+            "x": 0,
+            "z": 3.6
+          },
+          {
+            "d": 8.8,
+            "name": "Core Living & Dining",
+            "role": "living",
+            "w": 4.1,
+            "x": 3.2,
+            "z": 0
+          },
+          {
+            "d": 4.7,
+            "name": "Accessible Master Bedroom",
+            "role": "bedroom",
+            "w": 4.3,
+            "x": 7.3,
+            "z": 0
+          },
+          {
+            "d": 4.1,
+            "name": "Second Bedroom",
+            "role": "bedroom",
+            "w": 4.3,
+            "x": 7.3,
+            "z": 4.7
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.5,
+            "room": "Wet-Core Ventilated Bathroom",
+            "wall": "west",
+            "width": 1.1
+          },
+          {
+            "offset": 0.5,
+            "room": "Home Study",
+            "wall": "west",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Core Living & Dining",
+            "wall": "north",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "wall": "east",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "wall": "east",
+            "width": 1.5
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-086": {
+      "taskId": "SB-086",
+      "tierId": "T5_HIGH_DENSITY_CORE",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 158423.92,
+      "outputTokens": 47743,
+      "inputTokens": 24477,
+      "totalTokens": 72220,
+      "conversationId": "f87d9a0c-8e34-40d1-8ec0-9153e55846dc",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.68,
+            "room": "Accessible Master Bedroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.92
+          },
+          {
+            "offset": 0.35,
+            "room": "Wet-Core Ventilated Bathroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.92
+          },
+          {
+            "offset": 0.5,
+            "room": "Core Living & Dining",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.92
+          },
+          {
+            "offset": 0.5,
+            "room": "Home Study",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          },
+          {
+            "offset": 0.28,
+            "room": "Second Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.9
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Accessible Master Bedroom",
+            "w": 1.6,
+            "x": 1.825,
+            "z": 1.08
+          },
+          {
+            "d": 0.55,
+            "kind": "vanity",
+            "room": "Wet-Core Ventilated Bathroom",
+            "w": 1.2,
+            "x": 1.825,
+            "z": 8.965
+          },
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Core Living & Dining",
+            "w": 2.2,
+            "x": 5.89,
+            "z": 4.66
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Second Bedroom",
+            "w": 1.6,
+            "x": 9.955,
+            "z": 8.24
+          }
+        ],
+        "rooms": [
+          {
+            "d": 5.35,
+            "name": "Accessible Master Bedroom",
+            "role": "bedroom",
+            "w": 3.65,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 3.97,
+            "name": "Wet-Core Ventilated Bathroom",
+            "role": "bathroom",
+            "w": 3.65,
+            "x": 0,
+            "z": 5.35
+          },
+          {
+            "d": 9.32,
+            "name": "Core Living & Dining",
+            "role": "living",
+            "w": 4.48,
+            "x": 3.65,
+            "z": 0
+          },
+          {
+            "d": 3.9,
+            "name": "Home Study",
+            "role": "study",
+            "w": 3.65,
+            "x": 8.13,
+            "z": 0
+          },
+          {
+            "d": 5.42,
+            "name": "Second Bedroom",
+            "role": "bedroom",
+            "w": 3.65,
+            "x": 8.13,
+            "z": 3.9
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.55,
+            "room": "Accessible Master Bedroom",
+            "wall": "west",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Wet-Core Ventilated Bathroom",
+            "wall": "west",
+            "width": 1.2
+          },
+          {
+            "offset": 0.45,
+            "room": "Core Living & Dining",
+            "wall": "north",
+            "width": 1.8
+          },
+          {
+            "offset": 0.5,
+            "room": "Home Study",
+            "wall": "east",
+            "width": 1.4
+          },
+          {
+            "offset": 0.45,
+            "room": "Second Bedroom",
+            "wall": "east",
+            "width": 1.6
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-091": {
+      "taskId": "SB-091",
+      "tierId": "T5_HIGH_DENSITY_CORE",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 177812.0,
+      "outputTokens": 54693,
+      "inputTokens": 24471,
+      "totalTokens": 79164,
+      "conversationId": "3f7bb4c4-5ca6-4f26-88e9-2054ffde155e",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.24,
+            "room": "Core Living & Dining",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.92
+          },
+          {
+            "offset": 0.7,
+            "room": "Accessible Master Bedroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.92
+          },
+          {
+            "offset": 0.5,
+            "room": "Home Study",
+            "swing": "inward",
+            "wall": "north",
+            "width": 0.92
+          },
+          {
+            "offset": 0.5,
+            "room": "Wet-Core Ventilated Bathroom",
+            "swing": "inward",
+            "wall": "north",
+            "width": 0.92
+          },
+          {
+            "offset": 0.16,
+            "room": "Second Bedroom",
+            "swing": "inward",
+            "wall": "north",
+            "width": 0.92
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Core Living & Dining",
+            "w": 2.4,
+            "x": 3.88,
+            "z": 0.54
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Accessible Master Bedroom",
+            "w": 1.6,
+            "x": 9.9,
+            "z": 1.09
+          },
+          {
+            "d": 1,
+            "kind": "vanity",
+            "room": "Wet-Core Ventilated Bathroom",
+            "w": 0.5,
+            "x": 5.26,
+            "z": 7.42
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Second Bedroom",
+            "w": 1.6,
+            "x": 9.2,
+            "z": 8.75
+          }
+        ],
+        "rooms": [
+          {
+            "d": 5,
+            "name": "Core Living & Dining",
+            "role": "living",
+            "w": 7.76,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 5,
+            "name": "Accessible Master Bedroom",
+            "role": "bedroom",
+            "w": 4.2,
+            "x": 7.76,
+            "z": 0
+          },
+          {
+            "d": 4.84,
+            "name": "Home Study",
+            "role": "study",
+            "w": 3.2,
+            "x": 0,
+            "z": 5
+          },
+          {
+            "d": 4.84,
+            "name": "Wet-Core Ventilated Bathroom",
+            "role": "bathroom",
+            "w": 2.4,
+            "x": 3.2,
+            "z": 5
+          },
+          {
+            "d": 4.84,
+            "name": "Second Bedroom",
+            "role": "bedroom",
+            "w": 6.36,
+            "x": 5.6,
+            "z": 5
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.66,
+            "room": "Core Living & Dining",
+            "wall": "west",
+            "width": 1.2
+          },
+          {
+            "offset": 0.2,
+            "room": "Core Living & Dining",
+            "wall": "north",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "wall": "east",
+            "width": 1.8
+          },
+          {
+            "offset": 0.5,
+            "room": "Home Study",
+            "wall": "west",
+            "width": 1.4
+          },
+          {
+            "offset": 0.5,
+            "room": "Wet-Core Ventilated Bathroom",
+            "wall": "south",
+            "width": 1
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "wall": "east",
+            "width": 1.6
+          }
+        ]
+      },
+      "error": null
+    },
+    "SB-096": {
+      "taskId": "SB-096",
+      "tierId": "T5_HIGH_DENSITY_CORE",
+      "modelTier": "pro",
+      "mode": "raw",
+      "wallLatencyMs": 141345.27,
+      "outputTokens": 42924,
+      "inputTokens": 24480,
+      "totalTokens": 67404,
+      "conversationId": "b30388ef-d72f-4137-95e9-392161b7dc2a",
+      "parsed": {
+        "doors": [
+          {
+            "offset": 0.5,
+            "room": "Core Living & Dining",
+            "swing": "inward",
+            "wall": "south",
+            "width": 0.96
+          },
+          {
+            "offset": 0.5,
+            "room": "Home Study",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.92
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.92
+          },
+          {
+            "offset": 0.5,
+            "room": "Wet-Core Ventilated Bathroom",
+            "swing": "inward",
+            "wall": "west",
+            "width": 0.92
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "swing": "inward",
+            "wall": "east",
+            "width": 0.92
+          }
+        ],
+        "fixtures": [
+          {
+            "d": 0.9,
+            "kind": "sofa",
+            "room": "Core Living & Dining",
+            "w": 2.1,
+            "x": 7.16,
+            "z": 5.6
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Accessible Master Bedroom",
+            "w": 1.6,
+            "x": 1.8,
+            "z": 1.09
+          },
+          {
+            "d": 0.6,
+            "kind": "vanity",
+            "room": "Wet-Core Ventilated Bathroom",
+            "w": 1.2,
+            "x": 11.45,
+            "z": 9.97
+          },
+          {
+            "d": 2,
+            "kind": "bed",
+            "room": "Second Bedroom",
+            "w": 1.6,
+            "x": 1.8,
+            "z": 9.27
+          }
+        ],
+        "rooms": [
+          {
+            "d": 10.36,
+            "name": "Core Living & Dining",
+            "role": "living",
+            "w": 4.2,
+            "x": 4.1,
+            "z": 0
+          },
+          {
+            "d": 6.5,
+            "name": "Home Study",
+            "role": "study",
+            "w": 3.84,
+            "x": 8.3,
+            "z": 0
+          },
+          {
+            "d": 5.6,
+            "name": "Accessible Master Bedroom",
+            "role": "bedroom",
+            "w": 4.1,
+            "x": 0,
+            "z": 0
+          },
+          {
+            "d": 3.86,
+            "name": "Wet-Core Ventilated Bathroom",
+            "role": "bathroom",
+            "w": 3.84,
+            "x": 8.3,
+            "z": 6.5
+          },
+          {
+            "d": 4.76,
+            "name": "Second Bedroom",
+            "role": "bedroom",
+            "w": 4.1,
+            "x": 0,
+            "z": 5.6
+          }
+        ],
+        "windows": [
+          {
+            "offset": 0.5,
+            "room": "Core Living & Dining",
+            "wall": "north",
+            "width": 1.8
+          },
+          {
+            "offset": 0.5,
+            "room": "Home Study",
+            "wall": "east",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Accessible Master Bedroom",
+            "wall": "west",
+            "width": 1.6
+          },
+          {
+            "offset": 0.5,
+            "room": "Wet-Core Ventilated Bathroom",
+            "wall": "east",
+            "width": 1
+          },
+          {
+            "offset": 0.5,
+            "room": "Second Bedroom",
+            "wall": "west",
+            "width": 1.5
+          }
+        ]
+      },
+      "error": null
+    }
+  },
+  "flash_spec": {
+    "SB-001": {
+      "taskId": "SB-001",
+      "tierId": "T1_STUDIO_COMPACT",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 14959.2,
+      "outputTokens": 3489,
+      "inputTokens": 24867,
+      "totalTokens": 28356,
+      "conversationId": "64eb70f3-06f7-417e-a352-ee09bbeba9de",
+      "parsed": {
+        "bathPlacement": "west",
+        "lotDepthM": 5.6,
+        "lotWidthM": 6,
+        "minWalkwayWidthM": 0.75,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 18.1,
+            "nameEn": "Studio Living & Sleeping",
+            "requiredFixtures": [
+              "bed",
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 5.7,
+            "nameEn": "Bathroom",
+            "requiredFixtures": [
+              "vanity",
+              "toilet",
+              "shower"
+            ],
+            "role": "bathroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          1.92,
+          5.5
+        ]
+      },
+      "error": null
+    },
+    "SB-006": {
+      "taskId": "SB-006",
+      "tierId": "T1_STUDIO_COMPACT",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 10259.67,
+      "outputTokens": 2229,
+      "inputTokens": 24881,
+      "totalTokens": 27110,
+      "conversationId": "be9e2300-07a1-463b-8145-6446e6c18479",
+      "parsed": {
+        "bathPlacement": "west",
+        "lotDepthM": 6.02,
+        "lotWidthM": 6.15,
+        "minWalkwayWidthM": 0.75,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 20,
+            "nameEn": "Studio Living & Sleeping",
+            "requiredFixtures": [
+              "bed",
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 6.3,
+            "nameEn": "Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          1.97,
+          5.92
+        ]
+      },
+      "error": null
+    },
+    "SB-011": {
+      "taskId": "SB-011",
+      "tierId": "T1_STUDIO_COMPACT",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 11924.72,
+      "outputTokens": 2803,
+      "inputTokens": 24872,
+      "totalTokens": 27675,
+      "conversationId": "fb5b5ba1-ddb8-4e43-8327-06209b55387f",
+      "parsed": {
+        "bathPlacement": "west",
+        "lotDepthM": 6.44,
+        "lotWidthM": 6.3,
+        "minWalkwayWidthM": 0.75,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 21.9,
+            "nameEn": "Studio Living & Sleeping",
+            "requiredFixtures": [
+              "bed",
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 6.9,
+            "nameEn": "Bathroom",
+            "requiredFixtures": [
+              "vanity",
+              "toilet",
+              "shower"
+            ],
+            "role": "bathroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          2.02,
+          6.34
+        ]
+      },
+      "error": null
+    },
+    "SB-016": {
+      "taskId": "SB-016",
+      "tierId": "T1_STUDIO_COMPACT",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 10566.15,
+      "outputTokens": 2353,
+      "inputTokens": 24879,
+      "totalTokens": 27232,
+      "conversationId": "5747803b-3d9e-45a9-bf2a-35b2d94f29aa",
+      "parsed": {
+        "bathPlacement": "west",
+        "lotDepthM": 6.86,
+        "lotWidthM": 6.45,
+        "minWalkwayWidthM": 0.75,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 23.9,
+            "nameEn": "Studio Living & Sleeping",
+            "requiredFixtures": [
+              "bed",
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 7.5,
+            "nameEn": "Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          2.06,
+          6.76
+        ]
+      },
+      "error": null
+    },
+    "SB-021": {
+      "taskId": "SB-021",
+      "tierId": "T2_ONE_BED_URBAN",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 15084.96,
+      "outputTokens": 3616,
+      "inputTokens": 24887,
+      "totalTokens": 28503,
+      "conversationId": "b8985065-e495-4d8d-a917-ed5357cad814",
+      "parsed": {
+        "bathPlacement": "center",
+        "lotDepthM": 6.6,
+        "lotWidthM": 8,
+        "minWalkwayWidthM": 0.75,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 20.6,
+            "nameEn": "Living & Dining",
+            "requiredFixtures": [
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 12.7,
+            "nameEn": "Master Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          },
+          {
+            "minNetAreaSqm": 5.8,
+            "nameEn": "Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          4.64,
+          6.5
+        ]
+      },
+      "error": null
+    },
+    "SB-026": {
+      "taskId": "SB-026",
+      "tierId": "T2_ONE_BED_URBAN",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 10195.7,
+      "outputTokens": 2328,
+      "inputTokens": 24891,
+      "totalTokens": 27219,
+      "conversationId": "05e64111-c7fa-4719-a38b-5dd41a390e5d",
+      "parsed": {
+        "bathPlacement": "center",
+        "lotDepthM": 7.05,
+        "lotWidthM": 8.15,
+        "minWalkwayWidthM": 0.75,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 22.4,
+            "nameEn": "Living & Dining",
+            "requiredFixtures": [
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 13.8,
+            "nameEn": "Master Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          },
+          {
+            "minNetAreaSqm": 6.3,
+            "nameEn": "Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          4.73,
+          6.95
+        ]
+      },
+      "error": null
+    },
+    "SB-031": {
+      "taskId": "SB-031",
+      "tierId": "T2_ONE_BED_URBAN",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 8917.15,
+      "outputTokens": 1981,
+      "inputTokens": 24888,
+      "totalTokens": 26869,
+      "conversationId": "caa85d9d-329b-405c-af15-e5e1992a432d",
+      "parsed": {
+        "bathPlacement": "center",
+        "lotDepthM": 7.5,
+        "lotWidthM": 8.3,
+        "minWalkwayWidthM": 0.75,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 24.3,
+            "nameEn": "Living & Dining",
+            "requiredFixtures": [
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 14.9,
+            "nameEn": "Master Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          },
+          {
+            "minNetAreaSqm": 6.8,
+            "nameEn": "Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          4.81,
+          7.4
+        ]
+      },
+      "error": null
+    },
+    "SB-036": {
+      "taskId": "SB-036",
+      "tierId": "T2_ONE_BED_URBAN",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 9896.66,
+      "outputTokens": 2267,
+      "inputTokens": 24885,
+      "totalTokens": 27152,
+      "conversationId": "23e0009f-09f6-4258-aec7-dc592bb79c3b",
+      "parsed": {
+        "bathPlacement": "center",
+        "lotDepthM": 7.95,
+        "lotWidthM": 8.45,
+        "minWalkwayWidthM": 0.75,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 26.2,
+            "nameEn": "Living & Dining",
+            "requiredFixtures": [
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 16.1,
+            "nameEn": "Master Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          },
+          {
+            "minNetAreaSqm": 7.4,
+            "nameEn": "Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          4.9,
+          7.85
+        ]
+      },
+      "error": null
+    },
+    "SB-041": {
+      "taskId": "SB-041",
+      "tierId": "T3_TWO_BED_FAMILY",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 11331.43,
+      "outputTokens": 2693,
+      "inputTokens": 24905,
+      "totalTokens": 27598,
+      "conversationId": "82fc74d8-3e15-4db1-a81c-730316675864",
+      "parsed": {
+        "bathPlacement": "center",
+        "lotDepthM": 7.8,
+        "lotWidthM": 9.8,
+        "minWalkwayWidthM": 0.75,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 29,
+            "nameEn": "Living & Dining Hall",
+            "requiredFixtures": [
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 13.8,
+            "nameEn": "Master Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          },
+          {
+            "minNetAreaSqm": 6.1,
+            "nameEn": "Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          },
+          {
+            "minNetAreaSqm": 10.7,
+            "nameEn": "Second Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          4.7,
+          7.7
+        ]
+      },
+      "error": null
+    },
+    "SB-046": {
+      "taskId": "SB-046",
+      "tierId": "T3_TWO_BED_FAMILY",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 8899.91,
+      "outputTokens": 2004,
+      "inputTokens": 24896,
+      "totalTokens": 26900,
+      "conversationId": "3e98b4f4-d7ef-4d23-abd3-243fd6b6d4fc",
+      "parsed": {
+        "bathPlacement": "center",
+        "lotDepthM": 8.27,
+        "lotWidthM": 9.95,
+        "minWalkwayWidthM": 0.75,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 31.3,
+            "nameEn": "Living & Dining Hall",
+            "requiredFixtures": [
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 14.8,
+            "nameEn": "Master Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          },
+          {
+            "minNetAreaSqm": 6.6,
+            "nameEn": "Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          },
+          {
+            "minNetAreaSqm": 11.5,
+            "nameEn": "Second Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          4.78,
+          8.17
+        ]
+      },
+      "error": null
+    },
+    "SB-051": {
+      "taskId": "SB-051",
+      "tierId": "T3_TWO_BED_FAMILY",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 9193.98,
+      "outputTokens": 2078,
+      "inputTokens": 24903,
+      "totalTokens": 26981,
+      "conversationId": "90fcd85c-04ff-4742-a460-1436571c9e34",
+      "parsed": {
+        "bathPlacement": "center",
+        "lotDepthM": 8.74,
+        "lotWidthM": 10.1,
+        "minWalkwayWidthM": 0.75,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 33.5,
+            "nameEn": "Living & Dining Hall",
+            "requiredFixtures": [
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 15.9,
+            "nameEn": "Master Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          },
+          {
+            "minNetAreaSqm": 7.1,
+            "nameEn": "Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          },
+          {
+            "minNetAreaSqm": 12.4,
+            "nameEn": "Second Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          4.85,
+          8.64
+        ]
+      },
+      "error": null
+    },
+    "SB-056": {
+      "taskId": "SB-056",
+      "tierId": "T3_TWO_BED_FAMILY",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 11121.78,
+      "outputTokens": 2750,
+      "inputTokens": 24903,
+      "totalTokens": 27653,
+      "conversationId": "73c75672-9b45-43c5-a07a-525ffd8af747",
+      "parsed": {
+        "bathPlacement": "center",
+        "lotDepthM": 9.21,
+        "lotWidthM": 10.25,
+        "minWalkwayWidthM": 0.75,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 35.9,
+            "nameEn": "Living & Dining Hall",
+            "requiredFixtures": [
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 17,
+            "nameEn": "Master Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          },
+          {
+            "minNetAreaSqm": 7.6,
+            "nameEn": "Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          },
+          {
+            "minNetAreaSqm": 13.2,
+            "nameEn": "Second Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          4.92,
+          9.11
+        ]
+      },
+      "error": null
+    },
+    "SB-061": {
+      "taskId": "SB-061",
+      "tierId": "T4_ADA_ACCESSIBLE",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 8993.83,
+      "outputTokens": 1829,
+      "inputTokens": 24913,
+      "totalTokens": 26742,
+      "conversationId": "e0da274d-a84b-48b9-b51e-2d8ce6347806",
+      "parsed": {
+        "bathPlacement": "center",
+        "lotDepthM": 8.2,
+        "lotWidthM": 10.4,
+        "minWalkwayWidthM": 0.9,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 31.6,
+            "nameEn": "Accessible Living & Dining",
+            "requiredFixtures": [
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 15.4,
+            "nameEn": "Accessible Master Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          },
+          {
+            "minNetAreaSqm": 7.7,
+            "nameEn": "ADA Accessible Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          },
+          {
+            "minNetAreaSqm": 11.9,
+            "nameEn": "Accessible Second Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          5.2,
+          8.1
+        ]
+      },
+      "error": null
+    },
+    "SB-066": {
+      "taskId": "SB-066",
+      "tierId": "T4_ADA_ACCESSIBLE",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 11343.54,
+      "outputTokens": 2776,
+      "inputTokens": 24913,
+      "totalTokens": 27689,
+      "conversationId": "d60e9b89-42cc-4750-8488-9aa05c383997",
+      "parsed": {
+        "bathPlacement": "center",
+        "lotDepthM": 8.67,
+        "lotWidthM": 10.55,
+        "minWalkwayWidthM": 0.9,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 33.8,
+            "nameEn": "Accessible Living & Dining",
+            "requiredFixtures": [
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 16.5,
+            "nameEn": "Accessible Master Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          },
+          {
+            "minNetAreaSqm": 8.2,
+            "nameEn": "ADA Accessible Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          },
+          {
+            "minNetAreaSqm": 12.8,
+            "nameEn": "Accessible Second Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          5.28,
+          8.57
+        ]
+      },
+      "error": null
+    },
+    "SB-071": {
+      "taskId": "SB-071",
+      "tierId": "T4_ADA_ACCESSIBLE",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 8519.54,
+      "outputTokens": 1929,
+      "inputTokens": 24911,
+      "totalTokens": 26840,
+      "conversationId": "6d414214-2937-4430-bc24-e1984f641ffb",
+      "parsed": {
+        "bathPlacement": "center",
+        "lotDepthM": 9.14,
+        "lotWidthM": 10.7,
+        "minWalkwayWidthM": 0.9,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 36.2,
+            "nameEn": "Accessible Living & Dining",
+            "requiredFixtures": [
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 17.6,
+            "nameEn": "Accessible Master Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          },
+          {
+            "minNetAreaSqm": 8.8,
+            "nameEn": "ADA Accessible Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          },
+          {
+            "minNetAreaSqm": 13.7,
+            "nameEn": "Accessible Second Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          5.35,
+          9.04
+        ]
+      },
+      "error": null
+    },
+    "SB-076": {
+      "taskId": "SB-076",
+      "tierId": "T4_ADA_ACCESSIBLE",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 9451.47,
+      "outputTokens": 2103,
+      "inputTokens": 24914,
+      "totalTokens": 27017,
+      "conversationId": "5a2c8820-7e66-47a1-b63b-f2909e372eed",
+      "parsed": {
+        "bathPlacement": "center",
+        "lotDepthM": 9.61,
+        "lotWidthM": 10.85,
+        "minWalkwayWidthM": 0.9,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 38.6,
+            "nameEn": "Accessible Living & Dining",
+            "requiredFixtures": [
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 18.8,
+            "nameEn": "Accessible Master Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          },
+          {
+            "minNetAreaSqm": 9.4,
+            "nameEn": "ADA Accessible Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          },
+          {
+            "minNetAreaSqm": 14.6,
+            "nameEn": "Accessible Second Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          5.42,
+          9.51
+        ]
+      },
+      "error": null
+    },
+    "SB-081": {
+      "taskId": "SB-081",
+      "tierId": "T5_HIGH_DENSITY_CORE",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 9069.34,
+      "outputTokens": 2033,
+      "inputTokens": 24923,
+      "totalTokens": 26956,
+      "conversationId": "8c066a82-31f2-4081-8de1-40ae188cca75",
+      "parsed": {
+        "bathPlacement": "center",
+        "lotDepthM": 8.8,
+        "lotWidthM": 11.6,
+        "minWalkwayWidthM": 0.9,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 29.6,
+            "nameEn": "Core Living & Dining",
+            "requiredFixtures": [
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 11.2,
+            "nameEn": "Home Study",
+            "requiredFixtures": [],
+            "role": "study"
+          },
+          {
+            "minNetAreaSqm": 16.3,
+            "nameEn": "Accessible Master Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          },
+          {
+            "minNetAreaSqm": 8.2,
+            "nameEn": "Wet-Core Ventilated Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          },
+          {
+            "minNetAreaSqm": 13.3,
+            "nameEn": "Second Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          5.34,
+          4.58
+        ]
+      },
+      "error": null
+    },
+    "SB-086": {
+      "taskId": "SB-086",
+      "tierId": "T5_HIGH_DENSITY_CORE",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 10152.79,
+      "outputTokens": 2326,
+      "inputTokens": 24929,
+      "totalTokens": 27255,
+      "conversationId": "33022a88-94e6-45ed-a0ee-63190c633116",
+      "parsed": {
+        "bathPlacement": "center",
+        "lotDepthM": 9.32,
+        "lotWidthM": 11.78,
+        "minWalkwayWidthM": 0.9,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 31.8,
+            "nameEn": "Core Living & Dining",
+            "requiredFixtures": [
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 12.1,
+            "nameEn": "Home Study",
+            "requiredFixtures": [],
+            "role": "study"
+          },
+          {
+            "minNetAreaSqm": 17.6,
+            "nameEn": "Accessible Master Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          },
+          {
+            "minNetAreaSqm": 8.8,
+            "nameEn": "Wet-Core Ventilated Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          },
+          {
+            "minNetAreaSqm": 14.3,
+            "nameEn": "Second Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          5.42,
+          4.85
+        ]
+      },
+      "error": null
+    },
+    "SB-091": {
+      "taskId": "SB-091",
+      "tierId": "T5_HIGH_DENSITY_CORE",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 8903.4,
+      "outputTokens": 2167,
+      "inputTokens": 24926,
+      "totalTokens": 27093,
+      "conversationId": "7a5905bc-939f-4880-95f2-231abe45c517",
+      "parsed": {
+        "bathPlacement": "center",
+        "lotDepthM": 9.84,
+        "lotWidthM": 11.96,
+        "minWalkwayWidthM": 0.9,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 34.1,
+            "nameEn": "Core Living & Dining",
+            "requiredFixtures": [
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 12.9,
+            "nameEn": "Home Study",
+            "requiredFixtures": [],
+            "role": "study"
+          },
+          {
+            "minNetAreaSqm": 18.8,
+            "nameEn": "Accessible Master Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          },
+          {
+            "minNetAreaSqm": 9.4,
+            "nameEn": "Wet-Core Ventilated Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          },
+          {
+            "minNetAreaSqm": 15.3,
+            "nameEn": "Second Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          5.5,
+          5.12
+        ]
+      },
+      "error": null
+    },
+    "SB-096": {
+      "taskId": "SB-096",
+      "tierId": "T5_HIGH_DENSITY_CORE",
+      "modelTier": "flash",
+      "mode": "spec",
+      "wallLatencyMs": 8891.08,
+      "outputTokens": 2008,
+      "inputTokens": 24921,
+      "totalTokens": 26929,
+      "conversationId": "e1a079b1-0aea-432c-aa1a-3eba5037307e",
+      "parsed": {
+        "bathPlacement": "center",
+        "lotDepthM": 10.36,
+        "lotWidthM": 12.14,
+        "minWalkwayWidthM": 0.9,
+        "requiredRooms": [
+          {
+            "minNetAreaSqm": 36.5,
+            "nameEn": "Core Living & Dining",
+            "requiredFixtures": [
+              "sofa"
+            ],
+            "role": "living"
+          },
+          {
+            "minNetAreaSqm": 13.8,
+            "nameEn": "Home Study",
+            "requiredFixtures": [],
+            "role": "study"
+          },
+          {
+            "minNetAreaSqm": 20.1,
+            "nameEn": "Accessible Master Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          },
+          {
+            "minNetAreaSqm": 10.1,
+            "nameEn": "Wet-Core Ventilated Bathroom",
+            "requiredFixtures": [
+              "vanity"
+            ],
+            "role": "bathroom"
+          },
+          {
+            "minNetAreaSqm": 16.4,
+            "nameEn": "Second Bedroom",
+            "requiredFixtures": [
+              "bed"
+            ],
+            "role": "bedroom"
+          }
+        ],
+        "requiresAda1500mm": true,
+        "wallThicknessM": 0.14,
+        "wetCoreShaft": [
+          5.58,
+          5.39
+        ]
+      },
+      "error": null
+    }
+  }
+}

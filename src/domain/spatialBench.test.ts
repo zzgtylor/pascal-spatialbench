@@ -89,7 +89,7 @@ describe('SpatialBench TypeScript R1-R6 Geometric Referee & Benchmark Artifacts'
     expect(repFixedClash.rules.R3_DOOR_SWING_90_ARC.passed).toBe(true)
   })
 
-  it('loads 100 SpatialBench tasks across 5 tiers and 4 measured benchmark systems', () => {
+  it('loads 100 SpatialBench tasks across 5 tiers and 6 measured benchmark systems', () => {
     const tasksPayload = loadJson<SpatialBenchTasksPayload>('spatialbench-100-tasks.json')
     expect(tasksPayload.totalTasks).toBe(100)
     expect(tasksPayload.tasks).toHaveLength(100)
@@ -98,7 +98,7 @@ describe('SpatialBench TypeScript R1-R6 Geometric Referee & Benchmark Artifacts'
     expect(tierSet.size).toBe(5)
 
     const benchPayload = loadJson<BenchmarkResultsPayload>('benchmark-results.json')
-    expect(benchPayload.leaderboardSystems).toHaveLength(4)
+    expect(benchPayload.leaderboardSystems).toHaveLength(6)
     for (const sys of benchPayload.leaderboardSystems) {
       expect(sys.sampleSize).toBeGreaterThanOrEqual(20)
       expect(sys.p50LatencyMs).toBeGreaterThan(0)

@@ -1605,10 +1605,20 @@ def solve_and_repair_layout(
             return max(1.75 + wt, area_need)
         return max(1.70, area_need)
 
+    shaft_raw = task.get("wetCoreShaft")
+    shaft_z = float(shaft_raw[1]) if isinstance(shaft_raw, (list, tuple)) and len(shaft_raw) >= 2 else (lot_d - 0.10)
+    is_interior_shaft = 0.25 * lot_d < shaft_z < 0.75 * lot_d
+
     best_north_d = lot_d * 0.52
-    for trial_i in range(41):
-        nd = round(3.85 + (lot_d - 6.80) * (trial_i / 40.0), 3)
-        nd = max(3.85, min(lot_d - 2.95, nd))
+    candidate_nds = [
+        round(3.85 + (lot_d - 6.80) * (trial_i / 40.0), 3)
+        for trial_i in range(41)
+    ]
+    if is_interior_shaft:
+        candidate_nds = [round(lot_d - shaft_z, 3)] + candidate_nds
+
+    for raw_nd in candidate_nds:
+        nd = max(3.85, min(lot_d - 2.95, raw_nd))
         sd = round(lot_d - nd, 3)
         clear_nd = nd - wt
         clear_sd = sd - wt
@@ -1720,14 +1730,20 @@ def solve_and_repair_layout(
                 "hinge": "left",
             }
         )
-        windows.append(
-            {
-                "room": r["nameEn"],
-                "wall": "north",
-                "offset": 0.50,
-                "width": 1.0 if r["role"] == "bathroom" else min(2.2, rw * 0.52),
-            }
+        bath_touches_interior_shaft = (
+            r["role"] == "bathroom"
+            and is_interior_shaft
+            and abs(south_d - shaft_z) <= 0.18
         )
+        if not bath_touches_interior_shaft:
+            windows.append(
+                {
+                    "room": r["nameEn"],
+                    "wall": "north",
+                    "offset": 0.50,
+                    "width": 1.0 if r["role"] == "bathroom" else min(2.2, rw * 0.52),
+                }
+            )
         if r["role"] == "bathroom":
             fixtures.append(
                 {

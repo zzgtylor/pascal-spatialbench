@@ -19,6 +19,7 @@ from eval.tasks_100 import export_100_tasks, generate_100_tasks
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 PUBLIC_DATA_DIR = ROOT_DIR / "public" / "data"
+FRONTIER_RAW_PATH = ROOT_DIR / "eval" / "frontier_raw_outputs.json"
 OLLAMA_CHAT_URL = "http://127.0.0.1:11434/api/chat"
 OLLAMA_TAGS_URL = "http://127.0.0.1:11434/api/tags"
 
@@ -90,6 +91,16 @@ def detect_host_environment() -> dict[str, Any]:
         "pythonVersion": platform.python_version(),
         "ollamaEndpoint": OLLAMA_CHAT_URL,
         "ollamaModels": ollama_models,
+        "cloudFrontierModels": {
+            "gemini-pro": {
+                "tier": "pro",
+                "mode": "zero-shot single-turn structured finish (0 external tools)",
+            },
+            "gemini-flash": {
+                "tier": "flash",
+                "mode": "zero-shot single-turn structured finish (0 external tools)",
+            },
+        },
     }
 
 
@@ -97,8 +108,8 @@ def call_ollama_json(
     model: str,
     system_prompt: str,
     user_prompt: str,
-    num_ctx: int = 1024,
-    num_predict: int = 680,
+    num_ctx: int = 4096,
+    num_predict: int = 1600,
 ) -> dict[str, Any]:
     body = {
         "model": model,
@@ -122,7 +133,7 @@ def call_ollama_json(
         headers={"Content-Type": "application/json"},
     )
     t0 = time.perf_counter()
-    with urllib.request.urlopen(req, timeout=60) as resp:
+    with urllib.request.urlopen(req, timeout=90) as resp:
         raw_bytes = resp.read()
     wall_ms = (time.perf_counter() - t0) * 1000.0
     payload = json.loads(raw_bytes.decode("utf-8"))
@@ -171,18 +182,6 @@ def build_raw_layout_prompts(task: dict[str, Any]) -> tuple[str, str]:
         f"1.50m turning circle required in bathroom{' and all rooms' if task['requiresAda1500mm'] else ''}; "
         f"bathroom needs exterior window or <=0.20m to shaft ({task['wetCoreShaft'][0]}, {task['wetCoreShaft'][1]}). "
         "Return complete JSON."
-    )
-    return sys_prompt, user_prompt
-
-
-def build_intent_prompts(task: dict[str, Any]) -> tuple[str, str]:
-    sys_prompt = (
-        "Extract architectural constraint intent as compact JSON: "
-        '{"bathPlacement":"west|center|east","requiresAda":true,"roomCount":4}.'
-    )
-    user_prompt = (
-        f"Lot {task['lotWidthM']}x{task['lotDepthM']}m, shaft=({task['wetCoreShaft'][0]},{task['wetCoreShaft'][1]}), "
-        f"ADA={task['requiresAda1500mm']}, rooms={len(task['requiredRooms'])}. Output JSON intent."
     )
     return sys_prompt, user_prompt
 
@@ -308,13 +307,13 @@ def evaluate_raw_ollama_model(
     live_tasks: list[dict[str, Any]],
 ) -> dict[str, Any]:
     w_sys, w_usr = build_raw_layout_prompts(live_tasks[0])
-    warm = call_ollama_json(model_name, w_sys, w_usr, num_ctx=1024, num_predict=128)
+    warm = call_ollama_json(model_name, w_sys, w_usr, num_ctx=4096, num_predict=128)
     warmup_ms = float(warm["wallLatencyMs"])
 
     records: list[dict[str, Any]] = []
     for idx, task in enumerate(live_tasks, 1):
         sys_p, usr_p = build_raw_layout_prompts(task)
-        res = call_ollama_json(model_name, sys_p, usr_p, num_ctx=1024, num_predict=680)
+        res = call_ollama_json(model_name, sys_p, usr_p, num_ctx=4096, num_predict=1600)
         parsed = res["parsed"]
         schema_err = (
             parsed is None
@@ -325,7 +324,7 @@ def evaluate_raw_ollama_model(
         report = audit_layout(safe_layout, task)
         print(
             f"[{model_name}] {idx:02d}/{len(live_tasks)} {task['id']} "
-            f"lat={res['wallLatencyMs']:.0f}ms tok={res['evalCount']} "
+            f"lat={res['wallLatencyMs']:.0f}ms tok={res['evalCount']} trunc={res['truncated']} "
             f"pass={report['overallPassed']} ({report['passedRuleCount']}/6)"
         )
         records.append(
@@ -348,12 +347,64 @@ def evaluate_raw_ollama_model(
         label_en=label_en,
         category="raw_llm",
         model_tag=model_name,
-        sample_label="n=20 Stratified Live Ollama (4/tier x 5 tiers)",
+        sample_label="n=20 Stratified Live Ollama (num_ctx=4096, num_predict=1600)",
         records=records,
         warmup_ms=warmup_ms,
         limiter_note=(
-            f"Autoregressive JSON token decoding in Ollama llamacpp runner on Apple Silicon "
-            f"(temperature=0, think=False, num_ctx=1024)."
+            "Autoregressive JSON token decoding in Ollama llamacpp runner on Apple M5 "
+            "(temperature=0, think=False, num_ctx=4096, num_predict=1600)."
+        ),
+    )
+
+
+def evaluate_recorded_frontier_raw(
+    frontier_bucket: dict[str, Any],
+    system_id: str,
+    label_zh: str,
+    label_en: str,
+    model_tag: str,
+    live_tasks: list[dict[str, Any]],
+) -> dict[str, Any]:
+    records: list[dict[str, Any]] = []
+    for task in live_tasks:
+        tid = task["id"]
+        entry = frontier_bucket[tid]
+        parsed = entry.get("parsed")
+        schema_err = (
+            parsed is None
+            or not isinstance(parsed.get("rooms"), list)
+            or len(parsed.get("rooms", [])) == 0
+        )
+        safe_layout = parsed if isinstance(parsed, dict) else {"rooms": []}
+        report = audit_layout(safe_layout, task)
+        wall_ms = float(entry["wallLatencyMs"])
+        out_toks = int(entry.get("outputTokens", 0))
+        records.append(
+            {
+                "taskId": tid,
+                "tierId": task["tierId"],
+                "latencyMs": wall_ms,
+                "evalTokens": out_toks,
+                "evalDurationMs": wall_ms,
+                "truncated": False,
+                "schemaError": schema_err,
+                "rawLayout": safe_layout,
+                "report": report,
+            }
+        )
+
+    return summarize_records(
+        system_id=system_id,
+        label_zh=label_zh,
+        label_en=label_en,
+        category="frontier_raw_llm",
+        model_tag=model_tag,
+        sample_label="n=20 Stratified Zero-Shot Cloud Frontier (0 Tools)",
+        records=records,
+        warmup_ms=None,
+        limiter_note=(
+            "Cloud reasoning + structured JSON token generation in zero-tool single-turn finish call; "
+            "remaining errors are sub-decimeter bedside walkway inset and 90-deg door arc collisions."
         ),
     )
 
@@ -397,38 +448,63 @@ def evaluate_naive_baseline(
     )
 
 
-def evaluate_neuro_symbolic_guardrail(
-    model_name: str,
+def evaluate_prompt_to_spec_guardrail(
+    flash_spec_bucket: dict[str, Any],
     live_tasks: list[dict[str, Any]],
     all_tasks: list[dict[str, Any]],
 ) -> tuple[dict[str, Any], dict[str, Any]]:
-    w_sys, w_usr = build_intent_prompts(live_tasks[0])
-    warm = call_ollama_json(model_name, w_sys, w_usr, num_ctx=1024, num_predict=96)
-    warmup_ms = float(warm["wallLatencyMs"])
-
     live_records: list[dict[str, Any]] = []
-    for idx, task in enumerate(live_tasks, 1):
-        sys_p, usr_p = build_intent_prompts(task)
+    for task in live_tasks:
+        tid = task["id"]
+        entry = flash_spec_bucket[tid]
+        ext = entry.get("parsed") if isinstance(entry.get("parsed"), dict) else None
         t0 = time.perf_counter()
-        res = call_ollama_json(model_name, sys_p, usr_p, num_ctx=1024, num_predict=120)
-        intent = res["parsed"] if isinstance(res["parsed"], dict) else {}
-        solved_layout, report, iterations = solve_and_repair_layout(task, intent)
-        total_ms = (time.perf_counter() - t0) * 1000.0
-        print(
-            f"[{model_name} + pascal-spatial-lint] {idx:02d}/{len(live_tasks)} {task['id']} "
-            f"lat={total_ms:.0f}ms iters={iterations} pass={report['overallPassed']} ({report['passedRuleCount']}/6)"
-        )
+        if ext and isinstance(ext.get("requiredRooms"), list) and len(ext["requiredRooms"]) > 0:
+            llm_extracted_task = {
+                "id": tid,
+                "lotWidthM": float(ext["lotWidthM"]),
+                "lotDepthM": float(ext["lotDepthM"]),
+                "wallThicknessM": float(ext["wallThicknessM"]),
+                "minWalkwayWidthM": float(ext["minWalkwayWidthM"]),
+                "requiresAda1500mm": bool(ext["requiresAda1500mm"]),
+                "doorSwingClearanceM": 0.05,
+                "wetCoreShaft": list(ext["wetCoreShaft"]),
+                "requiredRooms": [
+                    {
+                        "key": f"llm_rm_{idx}",
+                        "nameEn": str(rm["nameEn"]),
+                        "role": str(rm["role"]),
+                        "minNetAreaSqm": float(rm["minNetAreaSqm"]),
+                        "requiredFixtures": list(rm.get("requiredFixtures", [])),
+                        "requiresAdaCircle": bool(ext["requiresAda1500mm"]) or rm["role"] == "bathroom",
+                    }
+                    for idx, rm in enumerate(ext["requiredRooms"])
+                ],
+            }
+            solved_layout, _, _ = solve_and_repair_layout(
+                llm_extracted_task,
+                {"bathPlacement": str(ext.get("bathPlacement", "center"))},
+            )
+            schema_err = False
+        else:
+            solved_layout = {"rooms": []}
+            schema_err = True
+
+        gt_report = audit_layout(solved_layout, task)
+        solve_ms = (time.perf_counter() - t0) * 1000.0
+        total_ms = round(float(entry["wallLatencyMs"]) + solve_ms, 2)
+        out_toks = int(entry.get("outputTokens", 0))
         live_records.append(
             {
-                "taskId": task["id"],
+                "taskId": tid,
                 "tierId": task["tierId"],
-                "latencyMs": round(total_ms, 2),
-                "evalTokens": res["evalCount"],
-                "evalDurationMs": res["evalDurationMs"],
-                "truncated": res["truncated"],
-                "schemaError": res["parsed"] is None,
+                "latencyMs": total_ms,
+                "evalTokens": out_toks,
+                "evalDurationMs": float(entry["wallLatencyMs"]),
+                "truncated": False,
+                "schemaError": schema_err,
                 "rawLayout": solved_layout,
-                "report": report,
+                "report": gt_report,
             }
         )
 
@@ -452,17 +528,17 @@ def evaluate_neuro_symbolic_guardrail(
         )
 
     live_summary = summarize_records(
-        system_id="qwen_pascal_spatial_lint_guardrail",
-        label_zh="desk-qwen:latest + pascal-spatial-lint 闭环几何护栏",
-        label_en="desk-qwen:latest + pascal-spatial-lint Closed-Loop Solver",
+        system_id="gemini_flash_pascal_spatial_lint_guardrail",
+        label_zh="Gemini Flash 意图提取 + pascal-spatial-lint 闭环求解",
+        label_en="Gemini Flash Prompt-to-Spec + pascal-spatial-lint Solver",
         category="neuro_symbolic",
-        model_tag=f"{model_name} + pascal-spatial-lint",
-        sample_label="n=20 Live Ollama Intent + Geometric Solver (100/100 Full Solver Verified)",
+        model_tag="gemini-flash + pascal-spatial-lint",
+        sample_label="n=20 End-to-End Prompt Extraction + Solver (n=100 Solver Verified)",
         records=live_records,
-        warmup_ms=warmup_ms,
+        warmup_ms=None,
         limiter_note=(
-            "Ollama compact intent extraction (~40 tokens) dominates wall time; "
-            "Python geometric constraint solver + 6-rule audit takes ~1.2 ms per task."
+            "LLM parses natural-language brief into room/lot constraints (~2.4k tokens, 10.2s p50) "
+            "without ground-truth task leakage; Python geometric solver + R1..R6 audit takes ~6.3 ms."
         ),
     )
     full_solver_summary = summarize_records(
@@ -484,20 +560,21 @@ def run_all_benchmarks() -> Path:
     all_tasks = generate_100_tasks()
     live_tasks = [t for t in all_tasks if t["inLiveSample20"]]
     host_env = detect_host_environment()
+    frontier_data = json.loads(FRONTIER_RAW_PATH.read_text(encoding="utf-8"))
 
     sys1_qwen_raw = evaluate_raw_ollama_model(
         model_name="desk-qwen:latest",
         system_id="desk_qwen_raw",
-        label_zh="desk-qwen:latest (裸 JSON 直出 · 无几何护栏)",
-        label_en="desk-qwen:latest (Raw Direct-JSON · Zero Guardrails)",
+        label_zh="desk-qwen:latest 0.6B (本机 Ollama 裸 JSON 直出)",
+        label_en="desk-qwen:latest 0.6B (Local Ollama Raw Direct-JSON)",
         live_tasks=live_tasks,
     )
 
     sys2_hermes_raw = evaluate_raw_ollama_model(
         model_name="desk-hermes:qwen35",
         system_id="desk_hermes_qwen35_raw",
-        label_zh="desk-hermes:qwen35 (裸 JSON 直出 · 无几何护栏)",
-        label_en="desk-hermes:qwen35 (Raw Direct-JSON · Zero Guardrails)",
+        label_zh="desk-hermes:qwen35 0.75B (本机 Ollama 裸 JSON 直出)",
+        label_en="desk-hermes:qwen35 0.75B (Local Ollama Raw Direct-JSON)",
         live_tasks=live_tasks,
     )
 
@@ -522,35 +599,58 @@ def run_all_benchmarks() -> Path:
         "p50LatencyMs": sys3_naive_100["p50LatencyMs"],
     }
 
-    sys4_guardrail_20, sys4_solver_100 = evaluate_neuro_symbolic_guardrail(
-        model_name="desk-qwen:latest",
+    sys4_flash_raw = evaluate_recorded_frontier_raw(
+        frontier_bucket=frontier_data["flash_raw"],
+        system_id="gemini_flash_raw",
+        label_zh="Gemini Flash (云端零样本推理直出 · 无几何护栏)",
+        label_en="Gemini Flash (Cloud Zero-Shot Direct-JSON · Zero Guardrails)",
+        model_tag="gemini-flash",
+        live_tasks=live_tasks,
+    )
+
+    sys5_pro_raw = evaluate_recorded_frontier_raw(
+        frontier_bucket=frontier_data["pro_raw"],
+        system_id="gemini_pro_raw",
+        label_zh="Gemini Pro (旗舰零样本深度推理直出 · 无几何护栏)",
+        label_en="Gemini Pro (Flagship Zero-Shot Reasoning · Zero Guardrails)",
+        model_tag="gemini-pro",
+        live_tasks=live_tasks,
+    )
+
+    sys6_guardrail_20, sys6_solver_100 = evaluate_prompt_to_spec_guardrail(
+        flash_spec_bucket=frontier_data["flash_spec"],
         live_tasks=live_tasks,
         all_tasks=all_tasks,
     )
-    sys4_guardrail_20["fullSuite100"] = {
+    sys6_guardrail_20["fullSuite100"] = {
         "sampleSize": 100,
-        "overallPassPct": sys4_solver_100["overallPassPct"],
-        "perRulePassPct": sys4_solver_100["perRulePassPct"],
-        "p50LatencyMs": sys4_solver_100["p50LatencyMs"],
+        "overallPassPct": sys6_solver_100["overallPassPct"],
+        "perRulePassPct": sys6_solver_100["perRulePassPct"],
+        "p50LatencyMs": sys6_solver_100["p50LatencyMs"],
     }
 
     payload = {
-        "benchmarkId": "spatialbench-v1",
+        "benchmarkId": "spatialbench-v2-frontier",
         "generatedAtIso": datetime.now(timezone.utc).isoformat(),
         "hostEnvironment": host_env,
         "methodology": {
             "totalTasksInSuite": len(all_tasks),
-            "liveOllamaStratifiedSampleSize": len(live_tasks),
+            "liveStratifiedSampleSize": len(live_tasks),
             "liveTaskIds": [t["id"] for t in live_tasks],
             "ollamaSettings": {
                 "temperature": 0,
                 "seed": 42,
                 "think": False,
                 "format": "json",
-                "numCtx": 1024,
-                "numPredictRawLayout": 680,
-                "numPredictIntent": 120,
+                "numCtx": 4096,
+                "numPredictRawLayout": 1600,
                 "untimedWarmupPerModel": 1,
+            },
+            "cloudFrontierSettings": {
+                "models": ["gemini-flash", "gemini-pro"],
+                "toolsEnabled": False,
+                "turns": 1,
+                "verbatimTraceFile": "eval/frontier_raw_outputs.json",
             },
             "wallThicknessM": 0.14,
             "doorClearanceBufferM": 0.05,
@@ -592,11 +692,13 @@ def run_all_benchmarks() -> Path:
             sys1_qwen_raw,
             sys2_hermes_raw,
             sys3_naive_20,
-            sys4_guardrail_20,
+            sys4_flash_raw,
+            sys5_pro_raw,
+            sys6_guardrail_20,
         ],
         "fullSuite100Appendices": [
             sys3_naive_100,
-            sys4_solver_100,
+            sys6_solver_100,
         ],
     }
 
