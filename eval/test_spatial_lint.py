@@ -6,6 +6,7 @@ from eval.spatial_lint import (
     build_naive_centerline_layout,
     inset_polygon,
     polygon_area,
+    sector_aabb_overlap_m,
     solve_and_repair_layout,
 )
 from eval.tasks_100 import generate_100_tasks
@@ -185,3 +186,16 @@ def test_calibrated_pascal_mcp_specimens_and_100_task_solver() -> None:
         assert solved_rep["overallPassed"] is True
         naive_rep = audit_layout(build_naive_centerline_layout(t), t)
         assert naive_rep["rules"]["R1_WALL_CLOSURE"]["passed"] is True
+
+
+def test_sector_boundary_tangency_reports_zero_overlap() -> None:
+    import math
+
+    tangency_overlap = sector_aabb_overlap_m(
+        (0.0, 0.0),
+        0.91,
+        0.0,
+        math.pi * 0.5,
+        (0.91, 0.2, 1.5, 0.8),
+    )
+    assert tangency_overlap == 0.0

@@ -269,12 +269,12 @@ export function sectorAabbOverlapM(
   }
   for (let k = 0; k <= 16; k++) {
     const ang = startAngle + (endAngle - startAngle) * (k / 16)
-    for (const frac of [0.25, 0.5, 0.75, 0.9, 1.0]) {
+    for (const frac of [0.25, 0.5, 0.75, 0.9, 0.98]) {
       const rr = radius * frac
       const qx = hx + rr * Math.cos(ang)
       const qz = hz + rr * Math.sin(ang)
-      if (qx >= minX && qx <= maxX && qz >= minZ && qz <= maxZ) {
-        maxPen = Math.max(maxPen, radius - rr + 0.01)
+      if (qx > minX && qx < maxX && qz > minZ && qz < maxZ) {
+        maxPen = Math.max(maxPen, radius - rr)
       }
     }
   }

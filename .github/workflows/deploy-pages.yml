@@ -24,6 +24,16 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Python spatial_lint referee tests
+        run: |
+          python -m pip install --upgrade pip pytest
+          PYTHONPATH=. pytest eval/test_spatial_lint.py -v
+
       - name: Setup Node.js 22
         uses: actions/setup-node@v4
         with:

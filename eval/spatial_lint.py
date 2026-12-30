@@ -210,12 +210,12 @@ def sector_aabb_overlap_m(
         for k in range(17)
     ]
     for ang in ray_angles:
-        for r_frac in (0.25, 0.5, 0.75, 0.9, 1.0):
+        for r_frac in (0.25, 0.5, 0.75, 0.9, 0.98):
             rr = radius * r_frac
             qx = hx + rr * math.cos(ang)
             qz = hz + rr * math.sin(ang)
-            if min_x <= qx <= max_x and min_z <= qz <= max_z:
-                max_pen = max(max_pen, radius - rr + 0.01)
+            if min_x < qx < max_x and min_z < qz < max_z:
+                max_pen = max(max_pen, radius - rr)
     return round(max_pen, 4)
 
 
@@ -363,6 +363,10 @@ def _eval_expr(expr: Any, env: dict[str, float]) -> float:
             return prod
         if op == "div":
             return vals[0] / vals[1] if len(vals) >= 2 and vals[1] != 0 else 0.0
+        if op == "min":
+            return min(vals) if vals else 0.0
+        if op == "max":
+            return max(vals) if vals else 0.0
     return 0.0
 
 
@@ -1075,7 +1079,11 @@ def audit_layout(
                 )
     else:
         for m, rm in zip(room_metrics, rooms):
-            min_default = 4.0 if rm["role"] == "bathroom" else (9.5 if rm["role"] == "bedroom" else 14.0)
+            min_default = (
+                4.0
+                if rm["role"] == "bathroom"
+                else (9.5 if rm["role"] == "bedroom" else (7.0 if rm["role"] == "study" else 14.0))
+            )
             if "minNetAreaSqm" in rm:
                 min_default = float(rm["minNetAreaSqm"])
             m["requiredMinNetSqm"] = min_default

@@ -229,7 +229,7 @@ const SPECIMENS = [
         doors: [{ wallIndex: 0, t: 0.78, width: 0.92, height: 2.1 }],
       },
       {
-        name: 'Cramped Interior Dark Bath (1.28m Width < 1.50m ADA)',
+        name: 'Cramped Interior Dark Bath (1.21m Clear < 1.50m ADA)',
         polygon: [[-0.4, -0.2], [0.95, -0.2], [0.95, 2.4], [-0.4, 2.4]],
         windows: [],
         doors: [{ wallIndex: 0, t: 0.5, width: 0.72, height: 2.1 }],
