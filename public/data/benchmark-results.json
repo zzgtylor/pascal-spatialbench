@@ -1,0 +1,780 @@
+{
+  "benchmarkId": "spatialbench-v1",
+  "generatedAtIso": "2026-12-30T04:19:36.747208+00:00",
+  "hostEnvironment": {
+    "os": "macOS 27.4 (arm64)",
+    "cpu": "Apple M5",
+    "logicalCores": 10,
+    "memoryGb": 16.0,
+    "pythonVersion": "3.12.14",
+    "ollamaEndpoint": "http://127.0.0.1:11434/api/chat",
+    "ollamaModels": {
+      "desk-hermes:qwen35": {
+        "digestShort": "d30e2c5657a1",
+        "parameterSize": "752.39M",
+        "quantizationLevel": "Q5_K_M",
+        "family": "qwen35",
+        "runner": "llamacpp"
+      },
+      "desk-qwen:long": {
+        "digestShort": "12dab69ece53",
+        "parameterSize": "596.05M",
+        "quantizationLevel": "Q8_0",
+        "family": "qwen3",
+        "runner": "llamacpp"
+      },
+      "desk-qwen:latest": {
+        "digestShort": "3b115854a1a0",
+        "parameterSize": "596.05M",
+        "quantizationLevel": "Q8_0",
+        "family": "qwen3",
+        "runner": "llamacpp"
+      }
+    }
+  },
+  "methodology": {
+    "totalTasksInSuite": 100,
+    "liveOllamaStratifiedSampleSize": 20,
+    "liveTaskIds": [
+      "SB-001",
+      "SB-006",
+      "SB-011",
+      "SB-016",
+      "SB-021",
+      "SB-026",
+      "SB-031",
+      "SB-036",
+      "SB-041",
+      "SB-046",
+      "SB-051",
+      "SB-056",
+      "SB-061",
+      "SB-066",
+      "SB-071",
+      "SB-076",
+      "SB-081",
+      "SB-086",
+      "SB-091",
+      "SB-096"
+    ],
+    "ollamaSettings": {
+      "temperature": 0,
+      "seed": 42,
+      "think": false,
+      "format": "json",
+      "numCtx": 1024,
+      "numPredictRawLayout": 680,
+      "numPredictIntent": 120,
+      "untimedWarmupPerModel": 1
+    },
+    "wallThicknessM": 0.14,
+    "doorClearanceBufferM": 0.05,
+    "adaTurningCircleDiameterM": 1.5
+  },
+  "ruleDefinitions": [
+    {
+      "id": "R1_WALL_CLOSURE",
+      "shortZh": "R1 墙体闭合无重叠",
+      "shortEn": "R1 Closed Non-Overlapping Polygons"
+    },
+    {
+      "id": "R2_NET_USABLE_AREA",
+      "shortZh": "R2 扣墙厚套内净面积",
+      "shortEn": "R2 Net Area After 0.14m Walls"
+    },
+    {
+      "id": "R3_DOOR_SWING_90_ARC",
+      "shortZh": "R3 门扇 90° 扫掠零干涉",
+      "shortEn": "R3 90° Door-Swing Arc Clearance"
+    },
+    {
+      "id": "R4_ADA_1500MM_TURNING",
+      "shortZh": "R4 ADA 1.50m 轮椅回转圆",
+      "shortEn": "R4 1.50m ADA Turning Circle"
+    },
+    {
+      "id": "R5_WALKWAY_CLEARANCE",
+      "shortZh": "R5 床周与家具净通道",
+      "shortEn": "R5 Bed & Fixture Clear Walkway"
+    },
+    {
+      "id": "R6_WET_VENTILATION",
+      "shortZh": "R6 湿区外窗/排风井",
+      "shortEn": "R6 Wet-Room Window or Shaft Vent"
+    }
+  ],
+  "leaderboardSystems": [
+    {
+      "systemId": "desk_qwen_raw",
+      "labelZh": "desk-qwen:latest (裸 JSON 直出 · 无几何护栏)",
+      "labelEn": "desk-qwen:latest (Raw Direct-JSON · Zero Guardrails)",
+      "category": "raw_llm",
+      "modelTag": "desk-qwen:latest",
+      "sampleSize": 20,
+      "sampleLabel": "n=20 Stratified Live Ollama (4/tier x 5 tiers)",
+      "overallPassedCount": 0,
+      "overallPassPct": 0.0,
+      "perRulePassCount": {
+        "R1_WALL_CLOSURE": 0,
+        "R2_NET_USABLE_AREA": 19,
+        "R3_DOOR_SWING_90_ARC": 0,
+        "R4_ADA_1500MM_TURNING": 18,
+        "R5_WALKWAY_CLEARANCE": 0,
+        "R6_WET_VENTILATION": 18
+      },
+      "perRulePassPct": {
+        "R1_WALL_CLOSURE": 0.0,
+        "R2_NET_USABLE_AREA": 95.0,
+        "R3_DOOR_SWING_90_ARC": 0.0,
+        "R4_ADA_1500MM_TURNING": 90.0,
+        "R5_WALKWAY_CLEARANCE": 0.0,
+        "R6_WET_VENTILATION": 90.0
+      },
+      "perTier": {
+        "T1_STUDIO_COMPACT": {
+          "passed": 0,
+          "total": 4,
+          "passPct": 0.0
+        },
+        "T2_ONE_BED_URBAN": {
+          "passed": 0,
+          "total": 4,
+          "passPct": 0.0
+        },
+        "T3_TWO_BED_FAMILY": {
+          "passed": 0,
+          "total": 4,
+          "passPct": 0.0
+        },
+        "T4_ADA_ACCESSIBLE": {
+          "passed": 0,
+          "total": 4,
+          "passPct": 0.0
+        },
+        "T5_HIGH_DENSITY_CORE": {
+          "passed": 0,
+          "total": 4,
+          "passPct": 0.0
+        }
+      },
+      "p50LatencyMs": 9702.92,
+      "p95LatencyMs": 14338.53,
+      "minLatencyMs": 5325.61,
+      "maxLatencyMs": 14455.69,
+      "warmupLatencyMs": 3633.61,
+      "meanOutputTokens": 484.2,
+      "decodeTokensPerSec": 50.9,
+      "schemaErrorCount": 1,
+      "truncatedCount": 1,
+      "limiter": "Autoregressive JSON token decoding in Ollama llamacpp runner on Apple Silicon (temperature=0, think=False, num_ctx=1024).",
+      "failureSnapshots": [
+        {
+          "taskId": "SB-001",
+          "tierId": "T1_STUDIO_COMPACT",
+          "latencyMs": 6519.34,
+          "schemaError": false,
+          "failedRules": [
+            "R1_WALL_CLOSURE",
+            "R3_DOOR_SWING_90_ARC",
+            "R5_WALKWAY_CLEARANCE"
+          ],
+          "violations": [
+            "Rooms 'Studio Living' and 'Sleeping' overlap by 33.60 m²",
+            "Rooms 'Studio Living' and 'Bathroom' overlap by 31.36 m²",
+            "Zero doors placed in floorplan",
+            "Only 0 doors placed for 2 required rooms"
+          ],
+          "roomCountEmitted": 3
+        },
+        {
+          "taskId": "SB-006",
+          "tierId": "T1_STUDIO_COMPACT",
+          "latencyMs": 6542.81,
+          "schemaError": false,
+          "failedRules": [
+            "R1_WALL_CLOSURE",
+            "R3_DOOR_SWING_90_ARC",
+            "R5_WALKWAY_CLEARANCE"
+          ],
+          "violations": [
+            "Rooms 'Studio Living' and 'Sleeping' overlap by 37.02 m²",
+            "Rooms 'Studio Living' and 'Bathroom' overlap by 37.02 m²",
+            "Zero doors placed in floorplan",
+            "Only 0 doors placed for 2 required rooms"
+          ],
+          "roomCountEmitted": 3
+        },
+        {
+          "taskId": "SB-011",
+          "tierId": "T1_STUDIO_COMPACT",
+          "latencyMs": 6291.78,
+          "schemaError": false,
+          "failedRules": [
+            "R1_WALL_CLOSURE",
+            "R3_DOOR_SWING_90_ARC",
+            "R4_ADA_1500MM_TURNING",
+            "R5_WALKWAY_CLEARANCE",
+            "R6_WET_VENTILATION"
+          ],
+          "violations": [
+            "Rooms 'Studio Living' and 'Sleeping' overlap by 40.57 m²",
+            "Zero doors placed in floorplan",
+            "Only 0 doors placed for 2 required rooms",
+            "No bathroom present to verify 1.50m ADA turning circle"
+          ],
+          "roomCountEmitted": 2
+        },
+        {
+          "taskId": "SB-016",
+          "tierId": "T1_STUDIO_COMPACT",
+          "latencyMs": 5325.61,
+          "schemaError": false,
+          "failedRules": [
+            "R1_WALL_CLOSURE",
+            "R3_DOOR_SWING_90_ARC",
+            "R5_WALKWAY_CLEARANCE"
+          ],
+          "violations": [
+            "Rooms 'Studio Living & Sleeping' and 'Bathroom' overlap by 44.25 m²",
+            "Zero doors placed in floorplan",
+            "Only 0 doors placed for 2 required rooms",
+            "Bed 'Bed 2' accessible walkway -3.29m < required 0.75m"
+          ],
+          "roomCountEmitted": 2
+        }
+      ]
+    },
+    {
+      "systemId": "desk_hermes_qwen35_raw",
+      "labelZh": "desk-hermes:qwen35 (裸 JSON 直出 · 无几何护栏)",
+      "labelEn": "desk-hermes:qwen35 (Raw Direct-JSON · Zero Guardrails)",
+      "category": "raw_llm",
+      "modelTag": "desk-hermes:qwen35",
+      "sampleSize": 20,
+      "sampleLabel": "n=20 Stratified Live Ollama (4/tier x 5 tiers)",
+      "overallPassedCount": 0,
+      "overallPassPct": 0.0,
+      "perRulePassCount": {
+        "R1_WALL_CLOSURE": 0,
+        "R2_NET_USABLE_AREA": 6,
+        "R3_DOOR_SWING_90_ARC": 3,
+        "R4_ADA_1500MM_TURNING": 6,
+        "R5_WALKWAY_CLEARANCE": 0,
+        "R6_WET_VENTILATION": 7
+      },
+      "perRulePassPct": {
+        "R1_WALL_CLOSURE": 0.0,
+        "R2_NET_USABLE_AREA": 30.0,
+        "R3_DOOR_SWING_90_ARC": 15.0,
+        "R4_ADA_1500MM_TURNING": 30.0,
+        "R5_WALKWAY_CLEARANCE": 0.0,
+        "R6_WET_VENTILATION": 35.0
+      },
+      "perTier": {
+        "T1_STUDIO_COMPACT": {
+          "passed": 0,
+          "total": 4,
+          "passPct": 0.0
+        },
+        "T2_ONE_BED_URBAN": {
+          "passed": 0,
+          "total": 4,
+          "passPct": 0.0
+        },
+        "T3_TWO_BED_FAMILY": {
+          "passed": 0,
+          "total": 4,
+          "passPct": 0.0
+        },
+        "T4_ADA_ACCESSIBLE": {
+          "passed": 0,
+          "total": 4,
+          "passPct": 0.0
+        },
+        "T5_HIGH_DENSITY_CORE": {
+          "passed": 0,
+          "total": 4,
+          "passPct": 0.0
+        }
+      },
+      "p50LatencyMs": 10185.91,
+      "p95LatencyMs": 13590.72,
+      "minLatencyMs": 6000.75,
+      "maxLatencyMs": 14207.25,
+      "warmupLatencyMs": 5571.42,
+      "meanOutputTokens": 601.9,
+      "decodeTokensPerSec": 60.9,
+      "schemaErrorCount": 13,
+      "truncatedCount": 13,
+      "limiter": "Autoregressive JSON token decoding in Ollama llamacpp runner on Apple Silicon (temperature=0, think=False, num_ctx=1024).",
+      "failureSnapshots": [
+        {
+          "taskId": "SB-001",
+          "tierId": "T1_STUDIO_COMPACT",
+          "latencyMs": 6168.97,
+          "schemaError": false,
+          "failedRules": [
+            "R1_WALL_CLOSURE",
+            "R3_DOOR_SWING_90_ARC",
+            "R5_WALKWAY_CLEARANCE"
+          ],
+          "violations": [
+            "Rooms 'Studio Living & Sleeping' and 'Bathroom' overlap by 10.56 m²",
+            "Only 1 doors placed for 2 required rooms",
+            "Door 1 90° swing arc collides with 'Sofa 1' (42.2 cm overlap)",
+            "Bed 'Bed 2' accessible walkway -1.03m < required 0.75m"
+          ],
+          "roomCountEmitted": 2
+        },
+        {
+          "taskId": "SB-006",
+          "tierId": "T1_STUDIO_COMPACT",
+          "latencyMs": 6000.75,
+          "schemaError": false,
+          "failedRules": [
+            "R1_WALL_CLOSURE",
+            "R3_DOOR_SWING_90_ARC",
+            "R5_WALKWAY_CLEARANCE"
+          ],
+          "violations": [
+            "Rooms 'Studio Living & Sleeping' and 'Bathroom' overlap by 37.02 m²",
+            "Only 1 doors placed for 2 required rooms",
+            "Bed 'Bed 2' accessible walkway -0.22m < required 0.75m"
+          ],
+          "roomCountEmitted": 2
+        },
+        {
+          "taskId": "SB-011",
+          "tierId": "T1_STUDIO_COMPACT",
+          "latencyMs": 6622.02,
+          "schemaError": false,
+          "failedRules": [
+            "R1_WALL_CLOSURE",
+            "R2_NET_USABLE_AREA",
+            "R3_DOOR_SWING_90_ARC",
+            "R4_ADA_1500MM_TURNING",
+            "R5_WALKWAY_CLEARANCE"
+          ],
+          "violations": [
+            "Room 'Bathroom' polygon is degenerate (0.02 m²)",
+            "Room 'Bathroom' exceeds lot boundary",
+            "Room 'Bathroom' net area 0.00 m² < required 6.90 m² (centerline 0.02 m²)",
+            "Only 1 doors placed for 2 required rooms"
+          ],
+          "roomCountEmitted": 2
+        },
+        {
+          "taskId": "SB-016",
+          "tierId": "T1_STUDIO_COMPACT",
+          "latencyMs": 7246.73,
+          "schemaError": false,
+          "failedRules": [
+            "R1_WALL_CLOSURE",
+            "R3_DOOR_SWING_90_ARC",
+            "R5_WALKWAY_CLEARANCE"
+          ],
+          "violations": [
+            "Rooms 'Studio Living & Sleeping' and 'Bathroom' overlap by 44.25 m²",
+            "Only 1 doors placed for 2 required rooms",
+            "Bed 'Bed 2' accessible walkway -0.22m < required 0.75m"
+          ],
+          "roomCountEmitted": 2
+        }
+      ]
+    },
+    {
+      "systemId": "naive_centerline_heuristic",
+      "labelZh": "朴素轴线启发式 (忽略 14cm 墙厚与 90° 门扇扫掠)",
+      "labelEn": "Naive Centerline Heuristic (No Wall-Thickness / No 90° Door Sweep)",
+      "category": "naive_heuristic",
+      "modelTag": "deterministic-centerline-v1",
+      "sampleSize": 20,
+      "sampleLabel": "n=20 Matched Subset (also audited on n=100 Full Suite)",
+      "overallPassedCount": 0,
+      "overallPassPct": 0.0,
+      "perRulePassCount": {
+        "R1_WALL_CLOSURE": 20,
+        "R2_NET_USABLE_AREA": 4,
+        "R3_DOOR_SWING_90_ARC": 0,
+        "R4_ADA_1500MM_TURNING": 16,
+        "R5_WALKWAY_CLEARANCE": 20,
+        "R6_WET_VENTILATION": 20
+      },
+      "perRulePassPct": {
+        "R1_WALL_CLOSURE": 100.0,
+        "R2_NET_USABLE_AREA": 20.0,
+        "R3_DOOR_SWING_90_ARC": 0.0,
+        "R4_ADA_1500MM_TURNING": 80.0,
+        "R5_WALKWAY_CLEARANCE": 100.0,
+        "R6_WET_VENTILATION": 100.0
+      },
+      "perTier": {
+        "T1_STUDIO_COMPACT": {
+          "passed": 0,
+          "total": 4,
+          "passPct": 0.0
+        },
+        "T2_ONE_BED_URBAN": {
+          "passed": 0,
+          "total": 4,
+          "passPct": 0.0
+        },
+        "T3_TWO_BED_FAMILY": {
+          "passed": 0,
+          "total": 4,
+          "passPct": 0.0
+        },
+        "T4_ADA_ACCESSIBLE": {
+          "passed": 0,
+          "total": 4,
+          "passPct": 0.0
+        },
+        "T5_HIGH_DENSITY_CORE": {
+          "passed": 0,
+          "total": 4,
+          "passPct": 0.0
+        }
+      },
+      "p50LatencyMs": 10.78,
+      "p95LatencyMs": 18.49,
+      "minLatencyMs": 5.84,
+      "maxLatencyMs": 18.69,
+      "warmupLatencyMs": null,
+      "meanOutputTokens": null,
+      "decodeTokensPerSec": null,
+      "schemaErrorCount": 0,
+      "truncatedCount": 0,
+      "limiter": "Single-core Python 2D polygon inset and inscribed-circle grid search.",
+      "failureSnapshots": [
+        {
+          "taskId": "SB-001",
+          "tierId": "T1_STUDIO_COMPACT",
+          "latencyMs": 14.395,
+          "schemaError": false,
+          "failedRules": [
+            "R3_DOOR_SWING_90_ARC"
+          ],
+          "violations": [
+            "Door 2 90° swing arc collides with 'South Corner Vanity' (62.4 cm overlap)"
+          ],
+          "roomCountEmitted": 2
+        },
+        {
+          "taskId": "SB-006",
+          "tierId": "T1_STUDIO_COMPACT",
+          "latencyMs": 9.675,
+          "schemaError": false,
+          "failedRules": [
+            "R3_DOOR_SWING_90_ARC"
+          ],
+          "violations": [
+            "Door 2 90° swing arc collides with 'South Corner Vanity' (62.5 cm overlap)"
+          ],
+          "roomCountEmitted": 2
+        },
+        {
+          "taskId": "SB-011",
+          "tierId": "T1_STUDIO_COMPACT",
+          "latencyMs": 8.184,
+          "schemaError": false,
+          "failedRules": [
+            "R3_DOOR_SWING_90_ARC"
+          ],
+          "violations": [
+            "Door 2 90° swing arc collides with 'South Corner Vanity' (62.6 cm overlap)"
+          ],
+          "roomCountEmitted": 2
+        },
+        {
+          "taskId": "SB-016",
+          "tierId": "T1_STUDIO_COMPACT",
+          "latencyMs": 5.844,
+          "schemaError": false,
+          "failedRules": [
+            "R3_DOOR_SWING_90_ARC"
+          ],
+          "violations": [
+            "Door 2 90° swing arc collides with 'South Corner Vanity' (62.6 cm overlap)"
+          ],
+          "roomCountEmitted": 2
+        }
+      ],
+      "fullSuite100": {
+        "sampleSize": 100,
+        "overallPassPct": 0.0,
+        "perRulePassPct": {
+          "R1_WALL_CLOSURE": 100.0,
+          "R2_NET_USABLE_AREA": 20.0,
+          "R3_DOOR_SWING_90_ARC": 0.0,
+          "R4_ADA_1500MM_TURNING": 93.0,
+          "R5_WALKWAY_CLEARANCE": 100.0,
+          "R6_WET_VENTILATION": 100.0
+        },
+        "p50LatencyMs": 6.53
+      }
+    },
+    {
+      "systemId": "qwen_pascal_spatial_lint_guardrail",
+      "labelZh": "desk-qwen:latest + pascal-spatial-lint 闭环几何护栏",
+      "labelEn": "desk-qwen:latest + pascal-spatial-lint Closed-Loop Solver",
+      "category": "neuro_symbolic",
+      "modelTag": "desk-qwen:latest + pascal-spatial-lint",
+      "sampleSize": 20,
+      "sampleLabel": "n=20 Live Ollama Intent + Geometric Solver (100/100 Full Solver Verified)",
+      "overallPassedCount": 20,
+      "overallPassPct": 100.0,
+      "perRulePassCount": {
+        "R1_WALL_CLOSURE": 20,
+        "R2_NET_USABLE_AREA": 20,
+        "R3_DOOR_SWING_90_ARC": 20,
+        "R4_ADA_1500MM_TURNING": 20,
+        "R5_WALKWAY_CLEARANCE": 20,
+        "R6_WET_VENTILATION": 20
+      },
+      "perRulePassPct": {
+        "R1_WALL_CLOSURE": 100.0,
+        "R2_NET_USABLE_AREA": 100.0,
+        "R3_DOOR_SWING_90_ARC": 100.0,
+        "R4_ADA_1500MM_TURNING": 100.0,
+        "R5_WALKWAY_CLEARANCE": 100.0,
+        "R6_WET_VENTILATION": 100.0
+      },
+      "perTier": {
+        "T1_STUDIO_COMPACT": {
+          "passed": 4,
+          "total": 4,
+          "passPct": 100.0
+        },
+        "T2_ONE_BED_URBAN": {
+          "passed": 4,
+          "total": 4,
+          "passPct": 100.0
+        },
+        "T3_TWO_BED_FAMILY": {
+          "passed": 4,
+          "total": 4,
+          "passPct": 100.0
+        },
+        "T4_ADA_ACCESSIBLE": {
+          "passed": 4,
+          "total": 4,
+          "passPct": 100.0
+        },
+        "T5_HIGH_DENSITY_CORE": {
+          "passed": 4,
+          "total": 4,
+          "passPct": 100.0
+        }
+      },
+      "p50LatencyMs": 305.93,
+      "p95LatencyMs": 401.88,
+      "minLatencyMs": 260.91,
+      "maxLatencyMs": 445.81,
+      "warmupLatencyMs": 419.95,
+      "meanOutputTokens": 19.4,
+      "decodeTokensPerSec": 77.8,
+      "schemaErrorCount": 0,
+      "truncatedCount": 0,
+      "limiter": "Ollama compact intent extraction (~40 tokens) dominates wall time; Python geometric constraint solver + 6-rule audit takes ~1.2 ms per task.",
+      "failureSnapshots": [],
+      "fullSuite100": {
+        "sampleSize": 100,
+        "overallPassPct": 100.0,
+        "perRulePassPct": {
+          "R1_WALL_CLOSURE": 100.0,
+          "R2_NET_USABLE_AREA": 100.0,
+          "R3_DOOR_SWING_90_ARC": 100.0,
+          "R4_ADA_1500MM_TURNING": 100.0,
+          "R5_WALKWAY_CLEARANCE": 100.0,
+          "R6_WET_VENTILATION": 100.0
+        },
+        "p50LatencyMs": 6.26
+      }
+    }
+  ],
+  "fullSuite100Appendices": [
+    {
+      "systemId": "naive_centerline_heuristic_100",
+      "labelZh": "朴素轴线启发式 (全量 100 题)",
+      "labelEn": "Naive Centerline Heuristic (Full n=100 Suite)",
+      "category": "naive_heuristic",
+      "modelTag": "deterministic-centerline-v1",
+      "sampleSize": 100,
+      "sampleLabel": "n=100 Full SpatialBench Suite",
+      "overallPassedCount": 0,
+      "overallPassPct": 0.0,
+      "perRulePassCount": {
+        "R1_WALL_CLOSURE": 100,
+        "R2_NET_USABLE_AREA": 20,
+        "R3_DOOR_SWING_90_ARC": 0,
+        "R4_ADA_1500MM_TURNING": 93,
+        "R5_WALKWAY_CLEARANCE": 100,
+        "R6_WET_VENTILATION": 100
+      },
+      "perRulePassPct": {
+        "R1_WALL_CLOSURE": 100.0,
+        "R2_NET_USABLE_AREA": 20.0,
+        "R3_DOOR_SWING_90_ARC": 0.0,
+        "R4_ADA_1500MM_TURNING": 93.0,
+        "R5_WALKWAY_CLEARANCE": 100.0,
+        "R6_WET_VENTILATION": 100.0
+      },
+      "perTier": {
+        "T1_STUDIO_COMPACT": {
+          "passed": 0,
+          "total": 20,
+          "passPct": 0.0
+        },
+        "T2_ONE_BED_URBAN": {
+          "passed": 0,
+          "total": 20,
+          "passPct": 0.0
+        },
+        "T3_TWO_BED_FAMILY": {
+          "passed": 0,
+          "total": 20,
+          "passPct": 0.0
+        },
+        "T4_ADA_ACCESSIBLE": {
+          "passed": 0,
+          "total": 20,
+          "passPct": 0.0
+        },
+        "T5_HIGH_DENSITY_CORE": {
+          "passed": 0,
+          "total": 20,
+          "passPct": 0.0
+        }
+      },
+      "p50LatencyMs": 6.53,
+      "p95LatencyMs": 9.98,
+      "minLatencyMs": 4.54,
+      "maxLatencyMs": 26.18,
+      "warmupLatencyMs": null,
+      "meanOutputTokens": null,
+      "decodeTokensPerSec": null,
+      "schemaErrorCount": 0,
+      "truncatedCount": 0,
+      "limiter": "Single-core Python 2D polygon inset and inscribed-circle grid search.",
+      "failureSnapshots": [
+        {
+          "taskId": "SB-001",
+          "tierId": "T1_STUDIO_COMPACT",
+          "latencyMs": 7.9,
+          "schemaError": false,
+          "failedRules": [
+            "R3_DOOR_SWING_90_ARC"
+          ],
+          "violations": [
+            "Door 2 90° swing arc collides with 'South Corner Vanity' (62.4 cm overlap)"
+          ],
+          "roomCountEmitted": 2
+        },
+        {
+          "taskId": "SB-002",
+          "tierId": "T1_STUDIO_COMPACT",
+          "latencyMs": 9.107,
+          "schemaError": false,
+          "failedRules": [
+            "R3_DOOR_SWING_90_ARC"
+          ],
+          "violations": [
+            "Door 2 90° swing arc collides with 'South Corner Vanity' (62.6 cm overlap)"
+          ],
+          "roomCountEmitted": 2
+        },
+        {
+          "taskId": "SB-003",
+          "tierId": "T1_STUDIO_COMPACT",
+          "latencyMs": 7.482,
+          "schemaError": false,
+          "failedRules": [
+            "R3_DOOR_SWING_90_ARC"
+          ],
+          "violations": [
+            "Door 2 90° swing arc collides with 'South Corner Vanity' (62.8 cm overlap)"
+          ],
+          "roomCountEmitted": 2
+        },
+        {
+          "taskId": "SB-004",
+          "tierId": "T1_STUDIO_COMPACT",
+          "latencyMs": 13.912,
+          "schemaError": false,
+          "failedRules": [
+            "R3_DOOR_SWING_90_ARC"
+          ],
+          "violations": [
+            "Door 2 90° swing arc collides with 'South Corner Vanity' (62.9 cm overlap)"
+          ],
+          "roomCountEmitted": 2
+        }
+      ]
+    },
+    {
+      "systemId": "pascal_spatial_lint_solver_100",
+      "labelZh": "pascal-spatial-lint 几何约束求解器 (全量 100 题验证)",
+      "labelEn": "pascal-spatial-lint Geometric Solver (Full 100-Task Suite)",
+      "category": "solver_full_100",
+      "modelTag": "pascal-spatial-lint-v1",
+      "sampleSize": 100,
+      "sampleLabel": "n=100 Full SpatialBench Suite",
+      "overallPassedCount": 100,
+      "overallPassPct": 100.0,
+      "perRulePassCount": {
+        "R1_WALL_CLOSURE": 100,
+        "R2_NET_USABLE_AREA": 100,
+        "R3_DOOR_SWING_90_ARC": 100,
+        "R4_ADA_1500MM_TURNING": 100,
+        "R5_WALKWAY_CLEARANCE": 100,
+        "R6_WET_VENTILATION": 100
+      },
+      "perRulePassPct": {
+        "R1_WALL_CLOSURE": 100.0,
+        "R2_NET_USABLE_AREA": 100.0,
+        "R3_DOOR_SWING_90_ARC": 100.0,
+        "R4_ADA_1500MM_TURNING": 100.0,
+        "R5_WALKWAY_CLEARANCE": 100.0,
+        "R6_WET_VENTILATION": 100.0
+      },
+      "perTier": {
+        "T1_STUDIO_COMPACT": {
+          "passed": 20,
+          "total": 20,
+          "passPct": 100.0
+        },
+        "T2_ONE_BED_URBAN": {
+          "passed": 20,
+          "total": 20,
+          "passPct": 100.0
+        },
+        "T3_TWO_BED_FAMILY": {
+          "passed": 20,
+          "total": 20,
+          "passPct": 100.0
+        },
+        "T4_ADA_ACCESSIBLE": {
+          "passed": 20,
+          "total": 20,
+          "passPct": 100.0
+        },
+        "T5_HIGH_DENSITY_CORE": {
+          "passed": 20,
+          "total": 20,
+          "passPct": 100.0
+        }
+      },
+      "p50LatencyMs": 6.26,
+      "p95LatencyMs": 8.1,
+      "minLatencyMs": 5.26,
+      "maxLatencyMs": 21.37,
+      "warmupLatencyMs": null,
+      "meanOutputTokens": null,
+      "decodeTokensPerSec": null,
+      "schemaErrorCount": 0,
+      "truncatedCount": 0,
+      "limiter": "Pure Python wall-thickness-compensated orthogonal solver + R1..R6 referee.",
+      "failureSnapshots": []
+    }
+  ]
+}

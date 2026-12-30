@@ -1,0 +1,26 @@
+{
+  "projectId": "pascal-spatialbench",
+  "generator": "@pascal-app/cli v1.1.6 MCP stdio JSON-RPC 2.0",
+  "generatedAtIso": "2026-12-30T03:48:45.839Z",
+  "totalToolCalls": 61,
+  "specimens": [
+    {
+      "key": "specimen-fail-door-clash",
+      "title": "LLM Failure #1 · 90-Deg Bathroom Door Slices Through Vanity (-56.6cm Overlap)",
+      "file": "specimen-fail-door-clash.json",
+      "nodeCount": 37
+    },
+    {
+      "key": "specimen-fail-ada-pinch",
+      "title": "LLM Failure #2 · 1.50m Wheelchair Turning Circle Blocked & Landlocked Dark Bath",
+      "file": "specimen-fail-ada-pinch.json",
+      "nodeCount": 37
+    },
+    {
+      "key": "specimen-gold-repaired",
+      "title": "pascal-spatial-lint Repaired Gold Standard · 6/6 Physical & ADA Rules Passed",
+      "file": "specimen-gold-repaired.json",
+      "nodeCount": 37
+    }
+  ]
+}
