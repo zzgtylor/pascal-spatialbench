@@ -347,6 +347,16 @@ export default function App() {
             {t.uploadJsonBtn}
           </button>
 
+          <a
+            href="https://github.com/zzgtylor/pascal-spatialbench"
+            target="_blank"
+            rel="noreferrer"
+            data-testid="github-repo-link"
+            className="inline-flex items-center gap-1 rounded-lg border border-slate-700 bg-slate-800/90 px-2.5 py-1 font-mono text-xs font-semibold text-slate-200 hover:border-emerald-400 hover:text-emerald-300"
+          >
+            GitHub
+          </a>
+
           <button
             type="button"
             onClick={toggleLanguage}
